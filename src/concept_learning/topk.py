@@ -77,15 +77,23 @@ class NeuronExplorer:
         direction = self.sae.decoder_direction(neuron).reshape(1, -1, 1, 1)
         return F.relu((fmaps * direction).sum(dim=1)).cpu()
 
-    def heatmap_overlays(self, images, neuron):
+    def heatmap_overlays(self, images, neuron, colormap="inferno", strength=0.6):
+        """Tint each image by its concept saliency map, graded by the map's intensity.
+
+        Each map is scaled by its own peak, so the colour reads as "where inside this photo" while the
+        activation printed above the panel carries "how strongly". A threshold shared across the displayed
+        images would instead make one panel's appearance depend on which other images sit next to it.
+        """
         maps = self.concept_maps(images, neuron)
-        threshold = 0.5 * maps.amax(dim=(1, 2)).mean()
+        cmap = plt.get_cmap(colormap)
         overlays = []
         for image, concept_map in zip(images, maps):
             shown = np.asarray(self._display(image), dtype=np.float32) / 255
             resized = F.interpolate(concept_map[None, None], size=shown.shape[:2], mode="bilinear")[0, 0].numpy()
-            mask = np.where(resized >= threshold.item(), 1.0, 0.2)[..., None]
-            overlays.append(0.3 * shown + 0.7 * shown * mask)
+            peak = resized.max()
+            intensity = resized / peak if peak > 0 else np.zeros_like(resized)
+            overlay = strength * intensity[..., None]
+            overlays.append((1 - overlay) * shown + overlay * cmap(intensity)[..., :3])
         return overlays
 
     def class_counts(self, neuron, top_n):
