@@ -14,6 +14,7 @@ dependencies = [
     "pytorchcv>=0.0.74",
     "jupyterlab>=4.3",
     "ipywidgets>=8.1",
+    "gdown>=5.2",
 ]
 
 [project.optional-dependencies]
