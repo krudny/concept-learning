@@ -1,9 +1,11 @@
 import argparse
 import shutil
+import ssl
 import tarfile
 import urllib.request
 from pathlib import Path
 
+import certifi
 from tqdm import tqdm
 
 from concept_learning.data import DATASET_FOLDER
@@ -19,7 +21,8 @@ def parse_args(argv=None):
 
 def download(url, path):
     request = urllib.request.Request(url, headers={"User-Agent": "concept-learning"})
-    with urllib.request.urlopen(request) as response, path.open("wb") as f:
+    context = ssl.create_default_context(cafile=certifi.where())
+    with urllib.request.urlopen(request, context=context) as response, path.open("wb") as f:
         total = int(response.headers.get("Content-Length", 0)) or None
         with tqdm(total=total, unit="B", unit_scale=True, desc=path.name) as progress:
             while chunk := response.read(1 << 20):
