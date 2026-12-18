@@ -5,5 +5,5 @@ __pycache__/
 .ipynb_checkpoints/
 
 datasets/
-outputs/
+
 keys.env
