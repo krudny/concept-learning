@@ -11,6 +11,7 @@ Parts of this project are adapted from [M-CBM](https://github.com/Antonio-Dee/M-
 | `src/concept_learning/scripts/extract_activations.py` | `mcbm/scripts/extract_activations.py` |
 | `src/concept_learning/scripts/train_sae.py` | `mcbm/scripts/train_sae.py` |
 | `src/concept_learning/topk.py` | `mcbm/scripts/name_concepts.py` (top-K selection, concept heatmaps) |
+| `src/concept_learning/naming.py` | `mcbm/scripts/name_concepts.py` (naming prompts, masked image preparation) |
 | `src/concept_learning/sae.py` | re-implements the SAE from [`sparse_autoencoder`](https://github.com/ai-safety-foundation/sparse_autoencoder) 1.10 (MIT), as used by M-CBM |
 
 ```
