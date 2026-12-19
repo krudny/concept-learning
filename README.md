@@ -69,6 +69,44 @@ Jednostki ukryte SAE (w opisie zadania „latenty”) nazywamy w projekcie i w k
 
    Notebook commitujemy razem z wynikami, żeby galeria była widoczna na GitHubie.
 
+## Poziom ambitny: nazwy pojęć z LLM
+
+Każdy neuron SAE dostaje nazwę od Gemini. Model widzi 10 zdjęć, na których neuron reaguje najmocniej (z przyciemnionym tłem), i 10 zdjęć, na których milczy. Na tej podstawie nazywa wspólną cechę wizualną. Podobne nazwy scalamy embeddingami, a na scalonych pojęciach uczymy rzadką regresję logistyczną.
+
+Klucz API bierzemy z [Google AI Studio](https://aistudio.google.com/apikey). Rozliczeń nie trzeba włączać, wystarczy darmowy tier. Skopiuj `keys.env.example` do `keys.env` i wklej klucz. Plik jest w `.gitignore`.
+
+```bash
+uv sync --extra cu128 --extra llm
+```
+
+1. Najpierw krótka próba na 10 neuronach. Zajmuje kilka minut i pokazuje, czy klucz i model działają:
+
+   ```bash
+   uv run --extra cu128 --extra llm python -m concept_learning.scripts.name_concepts --config configs/cub.json --sae-dir outputs/sae/<SAE> --neurons 0-10
+   ```
+
+2. Potem reszta neuronów w tym samym runie:
+
+   ```bash
+   uv run --extra cu128 --extra llm python -m concept_learning.scripts.name_concepts --config configs/cub.json --resume outputs/concepts/<RUN>
+   ```
+
+3. Scalanie podobnych nazw. W `merge_report.txt` widać pary tuż pod progiem, co pomaga dobrać `--threshold`:
+
+   ```bash
+   uv run --extra cu128 --extra llm python -m concept_learning.scripts.merge_concepts --config configs/cub.json --concept-dir outputs/concepts/<RUN>
+   ```
+
+4. Klasyfikator na pojęciach (bez zapytań do LLM):
+
+   ```bash
+   uv run --extra cu128 --extra llm python -m concept_learning.scripts.train_concept_classifier --config configs/cub.json --concept-dir outputs/concepts/<RUN>
+   ```
+
+5. Wyniki: `notebooks/concepts.ipynb`.
+
+Darmowy tier ma limity, dlatego skrypt wysyła najwyżej `llm_rpm` zapytań na minutę i `llm_rpd` dziennie (licznik jest w `outputs/llm_cache/usage.json` i zeruje się o północy czasu pacyficznego). Każda odpowiedź trafia do cache w `outputs/llm_cache/`, więc powtórne uruchomienie nie wysyła tych samych zapytań. Gdy skończy się dzienny limit, skrypt zapisuje to, co już ma, i wypisuje polecenie z `--resume`. Wystarczy je uruchomić następnego dnia.
+
 Testy (syntetyczny mini-zbiór, ok. 20 s na CPU): `uv run --extra cpu pytest`.
 
 Część kodu jest zaadaptowana z repozytorium [M-CBM](https://github.com/Antonio-Dee/M-CBM), zob. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

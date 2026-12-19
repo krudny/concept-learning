@@ -1,0 +1,359 @@
+neuron,concept_name,concept_id,merged_name
+1,head of a small bird,0,head of a small bird
+2,bird,1,bird
+3,bird head,2,bird head
+4,yellow underparts,3,yellow underparts
+5,grey and white plumage with black wingtips,4,grey and white plumage with black wingtips
+6,brown and white swallow,5,brown and white swallow
+7,nightjar,6,nightjar
+8,brown streaked plumage,7,brown streaked plumage
+9,iridescent plumage,8,iridescent plumage
+11,bright orange breast,9,bright orange breast feathers
+13,yellow and black plumage,10,yellow and black plumage
+14,hooked bill,11,hooked bill
+15,perched bird,12,perched bird
+16,red bird,13,red bird
+18,streaked underparts,14,streaked underparts
+22,shorebird standing on ground,15,shorebird standing on ground
+23,passerine bird,16,passerine bird
+27,streaked breast,17,streaked breast
+28,black cap and white eyering,18,black cap and white eyering
+29,bird chest and belly,19,bird chest and belly
+31,black cap on head,20,black cap
+32,hooded warbler head pattern,21,hooded warbler head pattern
+33,black feathers with iridescent blue sheen,22,black feathers with iridescent blue sheen
+34,black and white crested bird head,23,black and white crested bird head
+35,hooked bill,11,hooked bill
+37,head with prominent eyebrow stripe,24,head with prominent eyebrow stripe
+38,bird breast,25,bird breast
+39,head of bird,2,bird head
+40,hummingbird head,26,hummingbird head
+41,black mask across eyes,27,black mask across eyes
+42,reddish-brown throat and face patch,28,reddish-brown throat and face patch
+43,brown bird wing feathers,29,brown bird wing feathers
+44,greater roadrunner,30,greater roadrunner
+45,bright red feathers,31,bright red feathers
+46,reddish-brown spotted breast plumage,32,reddish-brown spotted breast plumage
+49,yellow crown spot,33,yellow crown spot
+53,caprimulgiform bird,34,caprimulgiform bird
+54,passerine bird held in hand,35,passerine bird held in hand
+56,streaked breast,17,streaked breast
+57,olive-green back and yellowish breast,36,olive-green back and yellowish breast
+58,perched bird,12,perched bird
+60,seagull head,37,seagull head
+61,brown spotted underparts,38,brown spotted underparts
+62,singing bird,39,singing bird
+64,hooded warbler head,40,hooded warbler head
+66,yellow bill,41,yellow bill
+67,black plumage,42,black plumage
+68,pelagic seabirds,43,pelagic seabirds
+69,red throat,44,red throat
+70,blackbird head and chest,45,blackbird head and chest
+71,blue and white plumage,46,blue and white plumage
+74,yellow breast and throat with black patch,47,yellow breast and throat with black patch
+75,red crest,48,red crest
+76,yellowish breast,49,yellow breast
+77,green jay,50,green jay
+80,yellow bird with black head and wings,51,yellow bird with black head and wings
+81,black and white head pattern,52,black and white head pattern
+82,flying bird,53,flying bird
+84,long thin beak,54,long thin beak
+85,brown and white breast feathers,55,brown and white breast feathers
+86,blue bird with brownish wingbars,56,blue bird with brownish wingbars
+87,passerine bird,16,passerine bird
+88,blue bird,57,blue bird
+89,iridescent plumage and long thin beak,58,iridescent plumage and long thin beak
+90,forked tail,59,forked tail
+91,water bird,60,water bird
+92,white wing,61,white wing
+93,buff-colored head with dark eyeline and striped back,62,buff-colored head with dark eyeline and striped back
+94,yellow breast and throat,63,yellow breast and throat
+95,seabird,64,seabird
+96,red bill,65,red bill
+97,yellowish underparts,3,yellow underparts
+98,bird,1,bird
+100,western grebe head and neck,66,western grebe head and neck
+102,jaeger with dark cap and white breast,67,jaeger with dark cap and white breast
+104,yellowish bill,68,yellowish bill
+105,red-bellied woodpecker,69,red-bellied woodpecker
+106,yellow breasted bird,70,yellow breasted bird
+107,brown and white cuckoo,71,brown and white cuckoo
+109,red feet,72,red feet
+110,black waterbird,73,black waterbird
+111,gray and white breast with spotted and striped wing feathers,74,gray and white breast with spotted and striped wing feathers
+112,gray crown and pinkish-brown plumage,75,gray crown and pinkish-brown plumage
+116,yellow underparts,3,yellow underparts
+119,bird head profile,76,bird head profile
+120,yellowish underparts with wing bars,77,yellowish underparts with wing bars
+121,black crown and pink bill,78,black crown and pink bill
+122,red head,79,red head
+125,yellowish white cap and black and white plumage,80,yellowish white cap and black and white plumage
+126,gray bird with black and white wings,81,gray bird with black and white wings
+127,seabird in flight,82,seabird in flight
+129,bird head,2,bird head
+130,pied-billed grebe,83,pied-billed grebe
+134,white underparts,84,white underparts
+137,yellow breast and throat,63,yellow breast and throat
+138,large pouched bill,85,large pouched bill
+139,rufous throat patch,86,rufous throat patch
+140,red eye with black eyebrow stripe,87,red eye with black eyebrow stripe
+142,bird,1,bird
+143,red bill with white facial plume,88,red bill with white facial plume
+144,hooked bill,11,hooked bill
+145,yellow plumage,89,yellow plumage
+147,reddish-brown crown,90,reddish-brown crown
+148,grey breast,91,grey breast
+149,perched songbird with a long tail,92,perched songbird with a long tail
+150,shaggy crest,93,shaggy crest
+151,bird belly,94,bird belly
+152,yellow wing-bar,95,yellow wing-bar
+155,ground-foraging songbird,96,ground-foraging songbird
+156,rufous underparts,97,rufous underparts
+157,avian back or wing,98,avian back or wing
+158,black and white plumage,99,black and white plumage
+160,black water-bird with long neck and webbed feet,100,black water-bird with long neck and webbed feet
+161,bird head,2,bird head
+162,tern in flight,101,tern in flight
+163,yellow breast and black face mask,102,yellow breast and black face mask
+164,red breast,103,red breast
+165,bird body,104,bird body
+166,brown and white streaked avian plumage,105,brown and white streaked avian plumage
+167,red-footed bird,106,red-footed bird
+168,streaked breast plumage,17,streaked breast
+169,yellowish-brown bird with a long tail and curved bill,107,yellowish-brown bird with a long tail and curved bill
+170,yellow breast with black necklace pattern,108,yellow breast with black necklace pattern
+171,olive-green back and yellow-tinted underparts,109,olive-green back and yellow-tinted underparts
+174,yellow breast,49,yellow breast
+176,snow background,110,snow background
+177,passerine bird,16,passerine bird
+179,black and white plumage,99,black and white plumage
+180,yellow eye,111,yellow eye
+182,chestnut flank patches,112,chestnut flank patches
+183,bird breast,25,bird breast
+184,streaked breast,17,streaked breast
+185,passerine bird,16,passerine bird
+186,yellow breast and gray head,113,yellow breast and gray head
+188,green kingfisher,114,green kingfisher
+189,white eyebrow stripe,115,white eyebrow stripe
+190,blue and white swallow,116,blue and white swallow
+191,blue bird wing,117,blue bird wing
+193,rufous crown,118,rufous crown
+195,black and white plumage,99,black and white plumage
+197,tyrannidae,119,tyrannidae
+198,waterbird head and neck,120,waterbird head and neck
+199,yellow eyebrow or lores,121,yellow eyebrow or lores
+201,webbed feet,122,webbed feet
+202,red bird body,123,red bird body
+203,pileated woodpecker head,124,pileated woodpecker head
+204,green iridescent hummingbird,125,green iridescent hummingbird
+205,passerine bird chest,126,passerine bird chest
+206,avian breast,25,bird breast
+207,yellow and black striped warbler,127,yellow and black striped warbler
+210,brown streaked breast,128,brown streaked breast
+211,bird body with wings and tail,129,bird body with wings and tail
+214,white neck collar on a black bird,130,white neck collar on a black bird
+215,black head,131,black head
+217,bird nest,132,bird nest
+218,white eyebrow stripe,115,white eyebrow stripe
+220,black and yellow head stripes,133,black and yellow head stripes
+221,caprimulgiform bird,34,caprimulgiform bird
+223,red breast,103,red breast
+225,broad white facial patch and thick triangular bill,134,broad white facial patch and thick triangular bill
+227,buff-colored facial pattern with dark eyestripe,135,buff-colored facial pattern with dark eyestripe
+228,mottled brown and white breast feathers,136,mottled brown and white breast feathers
+229,heavy-bodied gray and white seabird with a stout hooked bill,137,heavy-bodied gray and white seabird with a stout hooked bill
+230,blue-gray plumage with a large dagger-shaped bill and a rufous belly,138,blue-gray plumage with a large dagger-shaped bill and a rufous belly
+231,duck,139,duck
+235,bright avian plumage,140,bright avian plumage
+236,bright orange breast feathers,9,bright orange breast feathers
+237,bird body,104,bird body
+238,passerine bird chest and head,141,passerine bird chest and head
+239,iridescent green head plumage,142,iridescent green head plumage
+241,red face and yellow wing stripe,143,red face and yellow wing stripe
+242,bird breast with heavy spotting,144,bird breast with heavy spotting
+243,brown and white streaked passerine,145,brown and white streaked passerine
+246,bird belly,94,bird belly
+247,streaked breast,17,streaked breast
+248,white belly,146,white belly
+249,speckled breast,147,speckled breast
+250,bird,1,bird
+253,yellow eyebrow stripe,148,yellow eyebrow stripe
+254,perched bird,12,perched bird
+255,solid bright red bird,149,solid bright red bird
+256,gray back and white head,150,gray back and white head
+257,white bird,151,white bird
+258,seabird,64,seabird
+259,yellow breast,49,yellow breast
+260,crest on bird's head,152,crest on bird's head
+261,yellowish throat and yellow spectacles,153,yellowish throat and yellow spectacles
+265,red bill,65,red bill
+266,mottled grey and white breast,154,mottled grey and white breast
+269,black and white spotted or barred plumage on a bird,155,black and white spotted or barred plumage on a bird
+270,chestnut flank patches,112,chestnut flank patches
+271,gular pouch,156,gular pouch
+273,red eye with crest and orange bill,157,red eye with crest and orange bill
+275,red breast,103,red breast
+276,red eye of a grebe,158,red eye of a grebe
+278,ground,159,ground
+281,yellow breast,49,yellow breast
+284,bird chest,160,bird chest
+285,streaked brown and white upperparts with gray nape,161,streaked brown and white upperparts with gray nape
+287,black and white spotted woodpecker,162,black and white spotted woodpecker
+288,rufous flanks,163,rufous flanks
+289,spotted breast feathers,164,spotted breast feathers
+290,orange wing patch,165,orange wing patch
+291,bird wing,166,bird wing
+292,blue and white bird,167,blue and white bird
+293,black and white barred back,168,black and white barred back
+294,perched bird,12,perched bird
+295,iridescent green plumage,169,iridescent green plumage
+296,black and white bird,99,black and white plumage
+297,yellow plumage,89,yellow plumage
+298,streaked breast pattern,17,streaked breast
+299,black horns and yellow throat with black bib,170,black horns and yellow throat with black bib
+301,yellow bird,171,yellow bird
+303,passerine bird,16,passerine bird
+304,black and white striped head pattern,172,black and white striped head pattern
+307,white crown with black stripes,173,white crown with black stripes
+308,gray vermiculated plumage,174,gray vermiculated plumage
+309,yellow crown patch,175,yellow crown patch
+310,orange face patch and streaked breast,176,orange face patch and streaked breast
+312,bird,1,bird
+316,black head and grey body bird,177,black head and grey body bird
+317,buff-colored breast and crown stripe,178,buff-colored breast and crown stripe
+320,iridescent pink throat patch,179,iridescent pink throat patch
+321,grayish-brown bird breast,180,grayish-brown bird breast
+322,black and white neck pattern,181,black and white neck pattern
+325,yellow body with black wings,182,yellow body with black wings
+327,red eye,183,red eye
+328,passerine bird head and breast,184,passerine bird head and breast
+329,red facial skin and crest feathers,185,red facial skin and crest feathers
+331,black-and-white striped feathers,186,black-and-white striped feathers
+332,red head,79,red head
+336,bird on ground,187,bird on ground
+337,red breasted bird,103,red breast
+339,black facial mask on bird,188,black facial mask on bird
+340,passerine bird,16,passerine bird
+341,water bird,60,water bird
+342,bird,1,bird
+343,brown and white streaked underparts,189,brown and white streaked underparts
+344,white body with grey wings,190,white body with grey wings
+345,bird beak,191,bird beak
+348,ground foraging bird,192,ground foraging bird
+349,corvid,193,corvid
+352,tubenose seabird,194,tubenose seabird
+353,dark-grey head with white belly and pink bill,195,dark-grey head with white belly and pink bill
+355,brown bird,196,brown bird
+356,olive-green bird wing,197,olive-green bird wing
+357,gray and white bird torso,198,gray and white bird torso
+359,yellow breast,49,yellow breast
+361,yellowish underparts,3,yellow underparts
+362,yellowish underparts,3,yellow underparts
+363,glossy black plumage,199,glossy black plumage
+364,passerine bird,16,passerine bird
+365,brown and white speckled breast,200,brown and white speckled breast
+367,avian flank plumage,201,avian flank plumage
+368,red bill,65,red bill
+371,yellow bird,171,yellow bird
+372,bird beak,191,bird beak
+373,black plumage,42,black plumage
+375,jaeger,202,jaeger
+376,blue-gray and white crested kingfisher head,203,blue-gray and white crested kingfisher head
+377,red wing patch,204,red wing patch
+379,bird head,2,bird head
+381,blue crest and black-and-white wing pattern,205,blue crest and black-and-white wing pattern
+383,bird wing feathers,206,bird wing feathers
+384,blue feathers,207,blue feathers
+385,red throat patch,44,red throat
+386,yellow breast with black v-shaped collar,208,yellow breast with black v-shaped collar
+388,bird head,2,bird head
+389,glossy black plumage,199,glossy black plumage
+391,yellow belly and crest,209,yellow belly and crest
+392,ovenbird face and spotted breast,210,ovenbird face and spotted breast
+393,yellow breast plumage,49,yellow breast
+394,iridescent blue feathers,211,iridescent blue feathers
+395,red bill with a horn-like casque,212,red bill with a horn-like casque
+398,black and white spotted plumage,213,black and white spotted plumage
+399,bird breast,25,bird breast
+400,blue plumage,207,blue feathers
+401,waterbird body,214,waterbird body
+403,brown and white streaked passerine,145,brown and white streaked passerine
+404,orange wing patch,165,orange wing patch
+407,long neck and hooked beak waterbird,215,long neck and hooked beak waterbird
+408,white head and pinkish bill,216,white head and pinkish bill
+409,waterbird body and neck,217,waterbird body and neck
+410,bird body with wings and tail,129,bird body with wings and tail
+411,seabird,64,seabird
+412,red eye,183,red eye
+413,bird head and eye,218,bird head and eye
+415,bird breast,25,bird breast
+418,brown and white streaked plumage on tree trunk,219,brown and white streaked plumage on tree trunk
+419,ground-dwelling bird,220,ground-dwelling bird
+420,red eye and head crest,221,red eye and head crest
+421,yellow body,222,yellow body
+422,yellow plumage,89,yellow plumage
+423,speckled brown and white bird plumage,223,speckled brown and white bird plumage
+424,brown barred plumage,224,brown barred plumage
+425,red bill,65,red bill
+426,black bird head,131,black head
+429,bird standing on a wooden post,225,bird standing on a wooden post
+430,bird mask,226,bird mask
+431,brown bird,196,brown bird
+432,bird body,104,bird body
+434,bird chest,160,bird chest
+435,yellow underparts and black wings with white patches,227,yellow underparts and black wings with white patches
+436,passerine bird perched on a branch,228,passerine bird perched on a branch
+438,black and white spotted feathers,213,black and white spotted plumage
+439,yellow bird,171,yellow bird
+441,white breast and belly,146,white belly
+443,passerine wing bars,229,passerine wing bars
+444,marsh wren,230,marsh wren
+445,white head with yellow beak,231,white head with yellow beak
+447,passerine bird,16,passerine bird
+450,red head,79,red head
+451,seabird in flight,82,seabird in flight
+453,iridescent throat patch,232,iridescent throat patch
+454,perched bird,12,perched bird
+455,seabird,64,seabird
+456,grey and white underparts,233,grey and white underparts
+457,striped bird head,234,striped bird head
+458,yellow head,235,yellow head
+459,bird body,104,bird body
+462,white eyebrow stripe,115,white eyebrow stripe
+464,bird head,2,bird head
+465,black cap,20,black cap
+468,small brownish bird with barred wings,236,small brownish bird with barred wings
+469,vibrant multi-colored plumage,237,vibrant multi-colored plumage
+470,yellow breast with dark streaks,238,yellow breast with dark streaks
+471,white breast and black crown,239,white breast and black crown
+472,gray bird body,240,gray bird body
+473,perched songbird,241,perched songbird
+474,white eyebrow stripe,115,white eyebrow stripe
+475,blue bird,57,blue bird
+477,tern,242,tern
+478,avian back or wing feathers,243,avian back or wing feathers
+480,passerine bird chest,126,passerine bird chest
+482,seagull,244,seagull
+483,flying bird,53,flying bird
+484,grayish-brown bird chest and belly,245,grayish-brown bird chest and belly
+485,yellow breast with black streaking,246,yellow breast with black streaking
+486,passerine bird,16,passerine bird
+487,streaked brown chest feathers,247,streaked brown chest feathers
+488,bright orange plumage with black mask,248,bright orange plumage with black mask
+489,bird body,104,bird body
+492,yellow breast,49,yellow breast
+494,bird,1,bird
+495,brown patterned bird chest,249,brown patterned bird chest
+496,rock wren,250,rock wren
+497,spotted bird chest,251,spotted bird chest
+498,water bird,60,water bird
+499,streaked breast,17,streaked breast
+500,groove-billed black beak,252,groove-billed black beak
+501,corvid,193,corvid
+502,yellow underparts and dark eyeline,253,yellow underparts and dark eyeline
+503,red gular pouch,254,red gular pouch
+504,white breast and rufous head,255,white breast and rufous head
+505,yellow rump,256,yellow rump
+507,spotted underparts,257,spotted underparts
+508,ground bird with long tail,258,ground bird with long tail
+510,water bird head,259,water bird head

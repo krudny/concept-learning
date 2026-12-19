@@ -19,5 +19,15 @@
     "sae_epochs": 1000,
     "sae_patience": 50,
     "sae_ce_drop_tolerance": 0.005,
-    "sae_min_active_images": 25
+    "sae_min_active_images": 25,
+
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_embedding_model": "gemini-embedding-001",
+    "llm_rpm": 8,
+    "llm_rpd": 450,
+    "naming_n_active": 10,
+    "naming_n_inactive": 10,
+    "naming_top_classes": 5,
+    "merge_similarity_threshold": 0.985,
+    "concept_clf_C": [0.01, 0.03, 0.1, 0.3, 1.0]
 }

@@ -1,12 +1,14 @@
 import math
 import textwrap
 from collections import Counter
+from functools import cached_property
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 import torch
 import torch.nn.functional as F
+from PIL import Image
 
 from concept_learning.data import CUBDataset, cub_root, display_transform, eval_transform
 from concept_learning.models import load_backbone
@@ -95,6 +97,31 @@ class NeuronExplorer:
             overlay = strength * intensity[..., None]
             overlays.append((1 - overlay) * shown + overlay * cmap(intensity)[..., :3])
         return overlays
+
+    @cached_property
+    def backbone_features(self):
+        activation_dir = Path(load_json(self.sae_dir / "run_info.json")["activation_dir"])
+        return F.normalize(torch.load(activation_dir / "activations_train.pt")["features"].float(), dim=1)
+
+    def inactive_images(self, neuron, n):
+        zero = torch.nonzero(self.activations[:, neuron] == 0).squeeze(1)
+        top, _ = self.top_images(neuron, n)
+        similarity = self.backbone_features[zero] @ self.backbone_features[top].mean(0)
+        similar = zero[similarity.topk(n - n // 2).indices]
+        rest = zero[~torch.isin(zero, similar)]
+        generator = torch.Generator().manual_seed(neuron)
+        random = rest[torch.randperm(len(rest), generator=generator)[: n // 2]]
+        return torch.cat([similar, random]).tolist()
+
+    def masked_images(self, images, neuron):
+        masked = []
+        for image, concept_map in zip(images, self.concept_maps(images, neuron)):
+            shown = np.asarray(self._display(image), dtype=np.float32)
+            resized = F.interpolate(concept_map[None, None], size=(224, 224), mode="bilinear")[0, 0].numpy()
+            resized = resized / (resized.max() + 1e-8)
+            mask = np.where(resized >= 0.5, 1.0, 0.2)[..., None]
+            masked.append(Image.fromarray((shown * mask).astype(np.uint8)))
+        return masked
 
     def class_counts(self, neuron, top_n):
         indices, _ = self.top_images(neuron, top_n)

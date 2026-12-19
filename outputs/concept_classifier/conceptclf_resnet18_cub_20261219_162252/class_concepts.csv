@@ -1,0 +1,869 @@
+class,rank,concept,weight
+Black footed Albatross,1,hooked bill,0.9718052744865417
+Black footed Albatross,2,bird head,0.4235747456550598
+Black footed Albatross,3,red bill with a horn-like casque,0.30795708298683167
+Black footed Albatross,4,bird body with wings and tail,0.2729604244232178
+Black footed Albatross,5,white head and pinkish bill,0.18175984919071198
+Laysan Albatross,1,white bird,0.7569147348403931
+Laysan Albatross,2,seabird in flight,0.6333260536193848
+Laysan Albatross,3,white head and pinkish bill,0.6255050897598267
+Laysan Albatross,4,seabird,0.4926344156265259
+Laysan Albatross,5,hooked bill,0.4314749836921692
+Sooty Albatross,1,tubenose seabird,1.230750322341919
+Sooty Albatross,2,seabird,0.5114689469337463
+Sooty Albatross,3,bird mask,0.28794407844543457
+Sooty Albatross,4,hooked bill,0.28694286942481995
+Sooty Albatross,5,white head with yellow beak,0.16980765759944916
+Groove billed Ani,1,groove-billed black beak,1.3860281705856323
+Groove billed Ani,2,speckled brown and white bird plumage,0.09632782638072968
+Crested Auklet,1,crest on bird's head,1.3166147470474243
+Crested Auklet,2,bird breast,0.7451275587081909
+Crested Auklet,3,black head,0.2240435630083084
+Crested Auklet,4,red crest,0.10491132736206055
+Crested Auklet,5,red bill with white facial plume,0.0032826149836182594
+Least Auklet,1,mottled grey and white breast,1.137896180152893
+Least Auklet,2,speckled breast,0.5613411068916321
+Least Auklet,3,bird breast,0.29554229974746704
+Least Auklet,4,bird,0.09022016078233719
+Least Auklet,5,jaeger with dark cap and white breast,0.038814727216959
+Parakeet Auklet,1,speckled breast,0.9608030915260315
+Parakeet Auklet,2,red bill with white facial plume,0.6009109616279602
+Parakeet Auklet,3,grayish-brown bird chest and belly,0.5405958890914917
+Parakeet Auklet,4,red bill,0.5103297233581543
+Rhinoceros Auklet,1,red bill with a horn-like casque,1.0359587669372559
+Rhinoceros Auklet,2,bird body,0.5436606407165527
+Rhinoceros Auklet,3,bird breast,0.41471120715141296
+Rhinoceros Auklet,4,duck,0.24428190290927887
+Brewer Blackbird,1,blackbird head and chest,0.8052394390106201
+Brewer Blackbird,2,black head,0.6267390251159668
+Brewer Blackbird,3,red eye of a grebe,0.35302305221557617
+Brewer Blackbird,4,seabird in flight,0.2955510914325714
+Brewer Blackbird,5,passerine bird head and breast,0.25168225169181824
+Red winged Blackbird,1,red wing patch,1.1940045356750488
+Red winged Blackbird,2,crest on bird's head,0.998326301574707
+Rusty Blackbird,1,blackbird head and chest,0.843399167060852
+Rusty Blackbird,2,caprimulgiform bird,0.6148859262466431
+Rusty Blackbird,3,orange wing patch,0.436444491147995
+Rusty Blackbird,4,black head,0.38081395626068115
+Rusty Blackbird,5,black plumage,0.3685046434402466
+Yellow headed Blackbird,1,yellow head,1.349631428718567
+Bobolink,1,yellowish white cap and black and white plumage,1.2625247240066528
+Bobolink,2,orange face patch and streaked breast,0.3521880805492401
+Bobolink,3,black plumage,0.3475075364112854
+Bobolink,4,perched songbird with a long tail,0.15798419713974
+Indigo Bunting,1,blue feathers,1.0568008422851562
+Indigo Bunting,2,blue bird with brownish wingbars,0.4454551935195923
+Indigo Bunting,3,avian back or wing,0.09712124615907669
+Indigo Bunting,4,bird chest and belly,0.0774679183959961
+Indigo Bunting,5,black head,0.056881584227085114
+Lazuli Bunting,1,blue bird,0.9910656213760376
+Lazuli Bunting,2,blue bird with brownish wingbars,0.31199905276298523
+Lazuli Bunting,3,perched bird,0.23379287123680115
+Lazuli Bunting,4,blue feathers,0.2065882682800293
+Lazuli Bunting,5,red crest,0.08957482129335403
+Painted Bunting,1,vibrant multi-colored plumage,1.627226710319519
+Painted Bunting,2,red crest,0.19462302327156067
+Cardinal,1,bright red feathers,1.3172938823699951
+Cardinal,2,brown patterned bird chest,0.06880021840333939
+Spotted Catbird,1,spotted underparts,1.4566580057144165
+Spotted Catbird,2,speckled brown and white bird plumage,0.19131506979465485
+Spotted Catbird,3,avian back or wing,0.05492076277732849
+Gray Catbird,1,gray bird body,1.2816966772079468
+Gray Catbird,2,blue bird wing,0.14499066770076752
+Gray Catbird,3,brown and white streaked underparts,0.11629918217658997
+Gray Catbird,4,bird chest and belly,0.0647304430603981
+Yellow breasted Chat,1,yellow breast and throat,1.472723364830017
+Yellow breasted Chat,2,yellow rump,0.3855157792568207
+Yellow breasted Chat,3,yellow and black striped warbler,0.28192582726478577
+Yellow breasted Chat,4,yellow plumage,0.02416754886507988
+Yellow breasted Chat,5,yellow breast,0.0038563685957342386
+Eastern Towhee,1,rufous flanks,1.738332748413086
+Eastern Towhee,2,green kingfisher,0.5078825950622559
+Chuck will Widow,1,caprimulgiform bird,1.7791650295257568
+Chuck will Widow,2,bird breast,0.45835769176483154
+Chuck will Widow,3,bird,0.3041139245033264
+Chuck will Widow,4,bird beak,0.21235035359859467
+Chuck will Widow,5,red crest,0.1771911233663559
+Brandt Cormorant,1,long neck and hooked beak waterbird,0.8691361546516418
+Brandt Cormorant,2,yellow bill,0.5603621602058411
+Brandt Cormorant,3,black and white neck pattern,0.551038920879364
+Brandt Cormorant,4,black water-bird with long neck and webbed feet,0.4343695342540741
+Brandt Cormorant,5,water bird head,0.3874848783016205
+Red faced Cormorant,1,red facial skin and crest feathers,0.914004921913147
+Red faced Cormorant,2,crest on bird's head,0.8112800121307373
+Red faced Cormorant,3,black plumage,0.4483082592487335
+Red faced Cormorant,4,long neck and hooked beak waterbird,0.11547474563121796
+Red faced Cormorant,5,black water-bird with long neck and webbed feet,0.03280020132660866
+Pelagic Cormorant,1,red facial skin and crest feathers,0.9473652839660645
+Pelagic Cormorant,2,black water-bird with long neck and webbed feet,0.45013487339019775
+Pelagic Cormorant,3,black and white neck pattern,0.4381508529186249
+Pelagic Cormorant,4,bird breast,0.4364970922470093
+Pelagic Cormorant,5,long neck and hooked beak waterbird,0.3545103669166565
+Bronzed Cowbird,1,red eye,1.1648261547088623
+Bronzed Cowbird,2,black plumage,0.5957099199295044
+Bronzed Cowbird,3,passerine bird head and breast,0.16492150723934174
+Bronzed Cowbird,4,black feathers with iridescent blue sheen,0.12797778844833374
+Bronzed Cowbird,5,ground bird with long tail,0.12487250566482544
+Shiny Cowbird,1,glossy black plumage,1.0204463005065918
+Shiny Cowbird,2,grey breast,0.3533651828765869
+Shiny Cowbird,3,black plumage,0.22570011019706726
+Shiny Cowbird,4,black and white barred back,0.21073393523693085
+Shiny Cowbird,5,bird chest and belly,0.19928781688213348
+Brown Creeper,1,brown and white streaked plumage on tree trunk,1.2577720880508423
+American Crow,1,corvid,1.1130057573318481
+American Crow,2,gray bird body,0.4226427674293518
+American Crow,3,grey breast,0.37239569425582886
+American Crow,4,black feathers with iridescent blue sheen,0.33409133553504944
+American Crow,5,black plumage,0.2719377875328064
+Fish Crow,1,corvid,0.9669955372810364
+Fish Crow,2,seabird in flight,0.5296174883842468
+Fish Crow,3,bird wing,0.36158332228660583
+Fish Crow,4,water bird head,0.2946358621120453
+Fish Crow,5,yellowish-brown bird with a long tail and curved bill,0.27333688735961914
+Black billed Cuckoo,1,brown and white cuckoo,1.196195125579834
+Black billed Cuckoo,2,bird body with wings and tail,0.3748934864997864
+Black billed Cuckoo,3,bird beak,0.30954867601394653
+Black billed Cuckoo,4,yellowish-brown bird with a long tail and curved bill,0.0984967052936554
+Black billed Cuckoo,5,corvid,0.06297347694635391
+Mangrove Cuckoo,1,rufous underparts,0.8647792339324951
+Mangrove Cuckoo,2,bird body with wings and tail,0.42524757981300354
+Mangrove Cuckoo,3,brown and white cuckoo,0.3371991813182831
+Mangrove Cuckoo,4,yellowish-brown bird with a long tail and curved bill,0.31094592809677124
+Mangrove Cuckoo,5,yellow underparts and dark eyeline,0.3102251887321472
+Yellow billed Cuckoo,1,white underparts,0.5970380902290344
+Yellow billed Cuckoo,2,yellowish-brown bird with a long tail and curved bill,0.5392037034034729
+Yellow billed Cuckoo,3,yellow underparts,0.5292575359344482
+Yellow billed Cuckoo,4,brown and white cuckoo,0.5017373561859131
+Yellow billed Cuckoo,5,flying bird,0.3371758460998535
+Gray crowned Rosy Finch,1,gray crown and pinkish-brown plumage,1.5539885759353638
+Gray crowned Rosy Finch,2,passerine bird head and breast,0.013410617597401142
+Gray crowned Rosy Finch,3,black facial mask on bird,1.0739313438534737e-07
+Purple Finch,1,red head,1.3724324703216553
+Purple Finch,2,gray crown and pinkish-brown plumage,0.3975982666015625
+Purple Finch,3,bird breast with heavy spotting,0.3611127436161041
+Purple Finch,4,yellow breast,0.3344661295413971
+Purple Finch,5,streaked brown and white upperparts with gray nape,0.27340447902679443
+Northern Flicker,1,spotted breast feathers,1.4485894441604614
+Acadian Flycatcher,1,olive-green back and yellowish breast,1.3267443180084229
+Acadian Flycatcher,2,brown and white swallow,0.5533590316772461
+Acadian Flycatcher,3,grayish-brown bird breast,0.4402400255203247
+Acadian Flycatcher,4,bird beak,0.21579720079898834
+Acadian Flycatcher,5,hummingbird head,0.18715520203113556
+Great Crested Flycatcher,1,rufous crown,1.1997147798538208
+Great Crested Flycatcher,2,passerine bird chest,0.6422533392906189
+Great Crested Flycatcher,3,yellow breast,0.6373956799507141
+Great Crested Flycatcher,4,grayish-brown bird breast,0.6109216213226318
+Great Crested Flycatcher,5,perched bird,0.37498047947883606
+Least Flycatcher,1,olive-green back and yellowish breast,0.8446537852287292
+Least Flycatcher,2,passerine wing bars,0.660469651222229
+Least Flycatcher,3,passerine bird chest and head,0.42556217312812805
+Least Flycatcher,4,avian flank plumage,0.3752707839012146
+Least Flycatcher,5,yellow breast and gray head,0.3632171154022217
+Olive sided Flycatcher,1,grayish-brown bird chest and belly,0.9103034734725952
+Olive sided Flycatcher,2,tyrannidae,0.68953537940979
+Olive sided Flycatcher,3,black and white plumage,0.6391139626502991
+Olive sided Flycatcher,4,grayish-brown bird breast,0.4309639036655426
+Olive sided Flycatcher,5,grey and white underparts,0.42019733786582947
+Scissor tailed Flycatcher,1,forked tail,1.255104899406433
+Scissor tailed Flycatcher,2,hummingbird head,0.20642602443695068
+Vermilion Flycatcher,1,red bird,1.5732134580612183
+Vermilion Flycatcher,2,bird on ground,0.42913874983787537
+Vermilion Flycatcher,3,yellow and black plumage,0.2542453706264496
+Yellow bellied Flycatcher,1,olive-green back and yellowish breast,1.0188668966293335
+Yellow bellied Flycatcher,2,yellow breast,0.7236514091491699
+Yellow bellied Flycatcher,3,grayish-brown bird breast,0.5677805542945862
+Yellow bellied Flycatcher,4,bird,0.47876212000846863
+Yellow bellied Flycatcher,5,grey and white underparts,0.2879636585712433
+Frigatebird,1,red gular pouch,0.9809545874595642
+Frigatebird,2,seabird in flight,0.6730135083198547
+Frigatebird,3,white neck collar on a black bird,0.39652323722839355
+Frigatebird,4,seabird,0.36875203251838684
+Frigatebird,5,blue-gray and white crested kingfisher head,0.2894577383995056
+Northern Fulmar,1,red feet,1.0108109712600708
+Northern Fulmar,2,heavy-bodied gray and white seabird with a stout hooked bill,0.9695066213607788
+Northern Fulmar,3,hooked bill,0.44093453884124756
+Northern Fulmar,4,red bill with a horn-like casque,0.21180640161037445
+Northern Fulmar,5,white head and pinkish bill,0.007536222692579031
+Gadwall,1,gray vermiculated plumage,1.276016354560852
+Gadwall,2,black head,0.3579957187175751
+Gadwall,3,waterbird body,0.2222810685634613
+Gadwall,4,water bird head,0.21919360756874084
+Gadwall,5,water bird,0.20501463115215302
+American Goldfinch,1,yellow body with black wings,1.5959572792053223
+American Goldfinch,2,bright orange plumage with black mask,0.04110890254378319
+European Goldfinch,1,red face and yellow wing stripe,1.7590575218200684
+European Goldfinch,2,streaked underparts,0.08757255971431732
+Boat tailed Grackle,1,iridescent blue feathers,0.6204822659492493
+Boat tailed Grackle,2,glossy black plumage,0.5980228185653687
+Boat tailed Grackle,3,rufous underparts,0.5601160526275635
+Boat tailed Grackle,4,blackbird head and chest,0.5548831224441528
+Boat tailed Grackle,5,bird wing,0.47189614176750183
+Eared Grebe,1,waterbird head and neck,0.9284090399742126
+Eared Grebe,2,red eye of a grebe,0.7007371187210083
+Eared Grebe,3,crest on bird's head,0.3425111174583435
+Eared Grebe,4,water bird head,0.024683864787220955
+Horned Grebe,1,waterbird head and neck,1.0448168516159058
+Horned Grebe,2,red eye and head crest,0.31994277238845825
+Horned Grebe,3,bird breast,0.25887665152549744
+Horned Grebe,4,jaeger with dark cap and white breast,0.22580048441886902
+Horned Grebe,5,water bird,0.2040065973997116
+Pied billed Grebe,1,pied-billed grebe,1.0602333545684814
+Pied billed Grebe,2,waterbird body and neck,0.27721279859542847
+Pied billed Grebe,3,waterbird head and neck,0.2418910413980484
+Western Grebe,1,western grebe head and neck,1.2856732606887817
+Western Grebe,2,waterbird body and neck,0.09202518314123154
+Western Grebe,3,brown streaked plumage,0.05720115453004837
+Blue Grosbeak,1,blue bird with brownish wingbars,0.9420571327209473
+Blue Grosbeak,2,orange wing patch,0.7644949555397034
+Blue Grosbeak,3,blue feathers,0.27096474170684814
+Blue Grosbeak,4,pelagic seabirds,0.2409151792526245
+Blue Grosbeak,5,brown and white speckled breast,0.23552526533603668
+Evening Grosbeak,1,yellow underparts and black wings with white patches,2.0084657669067383
+Evening Grosbeak,2,yellow plumage,0.03858756646513939
+Pine Grosbeak,1,red breast,0.982997477054596
+Pine Grosbeak,2,yellow wing-bar,0.6581976413726807
+Pine Grosbeak,3,red head,0.6435348391532898
+Pine Grosbeak,4,reddish-brown crown,0.5425379276275635
+Pine Grosbeak,5,bird wing feathers,0.48719754815101624
+Rose breasted Grosbeak,1,red breast,1.3223319053649902
+Rose breasted Grosbeak,2,black crown and pink bill,0.12463797628879547
+Rose breasted Grosbeak,3,bird head and eye,0.12350929528474808
+Rose breasted Grosbeak,4,bright orange plumage with black mask,0.08420012891292572
+Rose breasted Grosbeak,5,hummingbird head,0.029962852597236633
+Pigeon Guillemot,1,red-footed bird,0.790867805480957
+Pigeon Guillemot,2,bird body with wings and tail,0.42404815554618835
+Pigeon Guillemot,3,tubenose seabird,0.4034266471862793
+Pigeon Guillemot,4,black head,0.3927607238292694
+Pigeon Guillemot,5,water bird head,0.34997695684432983
+California Gull,1,seagull,0.9081255197525024
+California Gull,2,webbed feet,0.764758825302124
+California Gull,3,white head with yellow beak,0.5080723166465759
+California Gull,4,bird,0.4424557089805603
+California Gull,5,gray and white bird torso,0.3407358229160309
+Glaucous winged Gull,1,gray back and white head,1.1192044019699097
+Glaucous winged Gull,2,gray and white bird torso,0.5440779328346252
+Glaucous winged Gull,3,white head with yellow beak,0.38455426692962646
+Glaucous winged Gull,4,mottled brown and white breast feathers,0.3542630076408386
+Glaucous winged Gull,5,seagull head,0.13234634697437286
+Heermann Gull,1,webbed feet,0.9985336661338806
+Heermann Gull,2,grayish-brown bird chest and belly,0.4737091362476349
+Heermann Gull,3,bird head,0.45343324542045593
+Heermann Gull,4,white belly,0.4424765706062317
+Heermann Gull,5,water bird,0.26324009895324707
+Herring Gull,1,webbed feet,0.6997233033180237
+Herring Gull,2,seagull,0.5998497009277344
+Herring Gull,3,mottled brown and white breast feathers,0.4105415344238281
+Herring Gull,4,brown and white streaked passerine,0.40847334265708923
+Herring Gull,5,white head with yellow beak,0.3956660032272339
+Ivory Gull,1,white bird,1.1682827472686768
+Ivory Gull,2,ground,0.2722855508327484
+Ivory Gull,3,white wing,0.21285425126552582
+Ivory Gull,4,waterbird body and neck,0.1073315367102623
+Ring billed Gull,1,seagull,1.1895016431808472
+Ring billed Gull,2,heavy-bodied gray and white seabird with a stout hooked bill,0.4969354271888733
+Ring billed Gull,3,mottled brown and white breast feathers,0.3050472140312195
+Ring billed Gull,4,white head with yellow beak,0.2896369993686676
+Ring billed Gull,5,seagull head,0.2725299596786499
+Slaty backed Gull,1,gray and white bird torso,0.9306597709655762
+Slaty backed Gull,2,mottled brown and white breast feathers,0.6995201706886292
+Slaty backed Gull,3,seagull head,0.1939062774181366
+Slaty backed Gull,4,passerine wing bars,0.11226125806570053
+Slaty backed Gull,5,water bird,0.07794517278671265
+Western Gull,1,webbed feet,1.1271673440933228
+Western Gull,2,gray and white bird torso,0.3810715079307556
+Western Gull,3,waterbird body,0.315883606672287
+Western Gull,4,bird chest and belly,0.2790653109550476
+Western Gull,5,grey and white plumage with black wingtips,0.25417134165763855
+Anna Hummingbird,1,yellow crown spot,0.6184298396110535
+Anna Hummingbird,2,grayish-brown bird chest and belly,0.5010882019996643
+Anna Hummingbird,3,iridescent pink throat patch,0.4501599967479706
+Anna Hummingbird,4,rufous throat patch,0.44680818915367126
+Anna Hummingbird,5,iridescent throat patch,0.4241306781768799
+Ruby throated Hummingbird,1,iridescent plumage and long thin beak,0.963525652885437
+Ruby throated Hummingbird,2,red throat,0.37283024191856384
+Ruby throated Hummingbird,3,hummingbird head,0.3498550355434418
+Ruby throated Hummingbird,4,tyrannidae,0.21328270435333252
+Ruby throated Hummingbird,5,iridescent pink throat patch,0.11681114882230759
+Rufous Hummingbird,1,rufous throat patch,1.4516412019729614
+Rufous Hummingbird,2,hummingbird head,0.32204872369766235
+Rufous Hummingbird,3,red crest,0.2621266543865204
+Rufous Hummingbird,4,long thin beak,0.2066468447446823
+Rufous Hummingbird,5,bright orange plumage with black mask,0.10062159597873688
+Green Violetear,1,green iridescent hummingbird,0.9296410083770752
+Green Violetear,2,passerine bird,0.6119089126586914
+Green Violetear,3,red throat,0.316927969455719
+Green Violetear,4,iridescent plumage and long thin beak,0.1402730941772461
+Long tailed Jaeger,1,white head and pinkish bill,0.673882007598877
+Long tailed Jaeger,2,seabird in flight,0.5232910513877869
+Long tailed Jaeger,3,nightjar,0.3664197623729706
+Long tailed Jaeger,4,black and white neck pattern,0.2995558977127075
+Long tailed Jaeger,5,white belly,0.2868909239768982
+Pomarine Jaeger,1,jaeger with dark cap and white breast,0.8419036269187927
+Pomarine Jaeger,2,jaeger,0.592248260974884
+Pomarine Jaeger,3,hooked bill,0.44253069162368774
+Pomarine Jaeger,4,water bird head,0.2580936849117279
+Pomarine Jaeger,5,spotted bird chest,0.2275254875421524
+Blue Jay,1,blue crest and black-and-white wing pattern,1.5293524265289307
+Blue Jay,2,blue feathers,0.1979171186685562
+Florida Jay,1,blue and white bird,0.9247249960899353
+Florida Jay,2,blue crest and black-and-white wing pattern,0.6211870312690735
+Florida Jay,3,grey and white underparts,0.5191344618797302
+Florida Jay,4,perched songbird with a long tail,0.3662607967853546
+Florida Jay,5,gray back and white head,0.182638481259346
+Green Jay,1,green jay,1.5580347776412964
+Dark eyed Junco,1,dark-grey head with white belly and pink bill,1.1748456954956055
+Dark eyed Junco,2,bird wing feathers,0.4412892162799835
+Dark eyed Junco,3,bird wing,0.2195996195077896
+Dark eyed Junco,4,perched bird,0.07246304303407669
+Tropical Kingbird,1,yellow breast,1.5801408290863037
+Tropical Kingbird,2,yellow plumage,0.2885757386684418
+Tropical Kingbird,3,grayish-brown bird breast,0.2857881784439087
+Tropical Kingbird,4,avian flank plumage,0.2420426458120346
+Tropical Kingbird,5,blue bird wing,0.13807056844234467
+Gray Kingbird,1,tyrannidae,0.9069865345954895
+Gray Kingbird,2,white underparts,0.4004749059677124
+Gray Kingbird,3,yellowish underparts with wing bars,0.27123066782951355
+Gray Kingbird,4,bird wing feathers,0.20819561183452606
+Gray Kingbird,5,grey breast,0.1326814591884613
+Belted Kingfisher,1,blue-gray and white crested kingfisher head,0.6511546969413757
+Belted Kingfisher,2,shaggy crest,0.62984299659729
+Belted Kingfisher,3,jaeger with dark cap and white breast,0.4512387812137604
+Belted Kingfisher,4,blue-gray plumage with a large dagger-shaped bill and a rufous belly,0.2930982708930969
+Belted Kingfisher,5,singing bird,0.27419790625572205
+Green Kingfisher,1,green kingfisher,1.1976218223571777
+Green Kingfisher,2,tyrannidae,0.5098986625671387
+Green Kingfisher,3,blue-gray plumage with a large dagger-shaped bill and a rufous belly,0.27742937207221985
+Green Kingfisher,4,bird breast,0.05977807939052582
+Green Kingfisher,5,black and white spotted plumage,0.059676509350538254
+Pied Kingfisher,1,black and white plumage,1.5055474042892456
+Pied Kingfisher,2,black-and-white striped feathers,0.4409253001213074
+Pied Kingfisher,3,blue-gray and white crested kingfisher head,0.37700721621513367
+Pied Kingfisher,4,perched bird,0.3650341331958771
+Pied Kingfisher,5,black and white head pattern,0.3118034303188324
+Ringed Kingfisher,1,blue-gray plumage with a large dagger-shaped bill and a rufous belly,1.073760986328125
+Ringed Kingfisher,2,blue-gray and white crested kingfisher head,0.6145183444023132
+White breasted Kingfisher,1,white breast and rufous head,1.2873047590255737
+Red legged Kittiwake,1,red feet,1.4325252771377563
+Red legged Kittiwake,2,white head with yellow beak,0.2703150510787964
+Red legged Kittiwake,3,bird standing on a wooden post,0.14401918649673462
+Red legged Kittiwake,4,seabird,0.07588309049606323
+Horned Lark,1,black horns and yellow throat with black bib,1.3767850399017334
+Horned Lark,2,black and white striped head pattern,0.5558956861495972
+Pacific Loon,1,red eye,0.9579207301139832
+Pacific Loon,2,jaeger with dark cap and white breast,0.6839020252227783
+Pacific Loon,3,tubenose seabird,0.49464091658592224
+Pacific Loon,4,western grebe head and neck,0.40549805760383606
+Pacific Loon,5,black and white neck pattern,0.39428848028182983
+Mallard,1,iridescent green head plumage,1.5409746170043945
+Mallard,2,iridescent plumage,0.4072326123714447
+Mallard,3,iridescent blue feathers,0.2842664122581482
+Mallard,4,red-footed bird,0.24660088121891022
+Mallard,5,duck,0.16391360759735107
+Western Meadowlark,1,yellow breast with black v-shaped collar,1.4148783683776855
+Western Meadowlark,2,yellow breast,0.45565757155418396
+Western Meadowlark,3,pelagic seabirds,0.36860671639442444
+Western Meadowlark,4,brown streaked plumage,0.0703715831041336
+Hooded Merganser,1,black and white crested bird head,1.6047379970550537
+Hooded Merganser,2,water bird,0.22617673873901367
+Hooded Merganser,3,bird head,0.2044367790222168
+Hooded Merganser,4,avian back or wing feathers,0.12358234822750092
+Red breasted Merganser,1,red eye with crest and orange bill,1.7445766925811768
+Red breasted Merganser,2,water bird,0.1939384788274765
+Red breasted Merganser,3,bird beak,0.12678395211696625
+Mockingbird,1,gray and white breast with spotted and striped wing feathers,1.0468910932540894
+Mockingbird,2,yellow breast,0.5437113642692566
+Mockingbird,3,grey and white plumage with black wingtips,0.2128162682056427
+Mockingbird,4,seagull,0.20116949081420898
+Mockingbird,5,ground-dwelling bird,0.15550394356250763
+Nighthawk,1,caprimulgiform bird,1.803869366645813
+Nighthawk,2,nightjar,0.7203432321548462
+Nighthawk,3,perched bird,0.41349947452545166
+Nighthawk,4,black waterbird,0.25205373764038086
+Nighthawk,5,jaeger with dark cap and white breast,0.2040635198354721
+Clark Nutcracker,1,gray bird with black and white wings,1.3703691959381104
+Clark Nutcracker,2,passerine bird head and breast,0.17644312977790833
+Clark Nutcracker,3,passerine wing bars,0.026904357597231865
+White breasted Nuthatch,1,white breast and black crown,1.4117802381515503
+White breasted Nuthatch,2,shaggy crest,0.09047681093215942
+White breasted Nuthatch,3,red crest,0.0232620220631361
+Baltimore Oriole,1,bright orange breast feathers,1.4663182497024536
+Baltimore Oriole,2,yellow plumage,0.1804005354642868
+Baltimore Oriole,3,black and white neck pattern,0.11208288371562958
+Baltimore Oriole,4,bright orange plumage with black mask,0.08867664635181427
+Baltimore Oriole,5,bird body,0.07900300621986389
+Hooded Oriole,1,bright orange breast feathers,0.8999624848365784
+Hooded Oriole,2,yellow bird with black head and wings,0.8717791438102722
+Hooded Oriole,3,yellow and black plumage,0.6145290732383728
+Hooded Oriole,4,bright orange plumage with black mask,0.2387605756521225
+Hooded Oriole,5,green kingfisher,0.07857320457696915
+Orchard Oriole,1,bright orange breast feathers,0.8900985717773438
+Orchard Oriole,2,orange wing patch,0.7350937128067017
+Orchard Oriole,3,rufous underparts,0.5352884531021118
+Orchard Oriole,4,passerine bird perched on a branch,0.3405398428440094
+Orchard Oriole,5,bird breast,0.3367723226547241
+Scott Oriole,1,yellow bird with black head and wings,1.5228151082992554
+Scott Oriole,2,perched bird,0.17613165080547333
+Scott Oriole,3,bird beak,0.1320616602897644
+Ovenbird,1,ovenbird face and spotted breast,1.1819182634353638
+Ovenbird,2,brown bird,0.35522541403770447
+Ovenbird,3,bird beak,0.2647360861301422
+Ovenbird,4,bright orange plumage with black mask,0.23364198207855225
+Brown Pelican,1,gular pouch,1.3853281736373901
+Brown Pelican,2,black and white neck pattern,0.28382840752601624
+White Pelican,1,large pouched bill,1.4521533250808716
+White Pelican,2,waterbird body,0.3223722577095032
+White Pelican,3,flying bird,0.18067499995231628
+Western Wood Pewee,1,grayish-brown bird chest and belly,0.8571655750274658
+Western Wood Pewee,2,grayish-brown bird breast,0.7526038289070129
+Western Wood Pewee,3,black head,0.7197509407997131
+Western Wood Pewee,4,bird belly,0.5286008715629578
+Western Wood Pewee,5,black and white head pattern,0.3440283536911011
+Sayornis,1,passerine bird chest,0.6301171779632568
+Sayornis,2,grayish-brown bird breast,0.5736213326454163
+Sayornis,3,grey and white underparts,0.48730865120887756
+Sayornis,4,tyrannidae,0.4405982196331024
+Sayornis,5,flying bird,0.41138988733291626
+American Pipit,1,bird breast with heavy spotting,0.8731075525283813
+American Pipit,2,black horns and yellow throat with black bib,0.7099681496620178
+American Pipit,3,streaked breast,0.6721195578575134
+American Pipit,4,grayish-brown bird breast,0.5713342428207397
+American Pipit,5,passerine bird,0.5427866578102112
+Whip poor Will,1,caprimulgiform bird,1.2524851560592651
+Whip poor Will,2,groove-billed black beak,0.3613094985485077
+Whip poor Will,3,yellow crown spot,0.2247304469347
+Whip poor Will,4,nightjar,0.19934092462062836
+Whip poor Will,5,head of a small bird,0.10907016694545746
+Horned Puffin,1,broad white facial patch and thick triangular bill,1.7086865901947021
+Horned Puffin,2,white wing,0.24408866465091705
+Common Raven,1,corvid,0.9878519773483276
+Common Raven,2,black and white spotted plumage,0.5186258554458618
+Common Raven,3,white neck collar on a black bird,0.4324093461036682
+Common Raven,4,black waterbird,0.3635426461696625
+Common Raven,5,grey and white plumage with black wingtips,0.2524692118167877
+White necked Raven,1,yellowish white cap and black and white plumage,0.7202495336532593
+White necked Raven,2,white neck collar on a black bird,0.5996553301811218
+White necked Raven,3,black waterbird,0.4428274929523468
+White necked Raven,4,bird body with wings and tail,0.41811075806617737
+White necked Raven,5,black plumage,0.3588634133338928
+American Redstart,1,orange wing patch,1.4225949048995972
+American Redstart,2,perched songbird,0.29739123582839966
+American Redstart,3,yellow breasted bird,0.21454495191574097
+American Redstart,4,yellow plumage,0.1659078299999237
+American Redstart,5,red eye and head crest,0.15297092497348785
+Geococcyx,1,greater roadrunner,1.2437245845794678
+Geococcyx,2,bird beak,0.3692667782306671
+Geococcyx,3,seagull head,0.09473594278097153
+Geococcyx,4,brown streaked plumage,0.011832861229777336
+Loggerhead Shrike,1,black mask across eyes,0.9797275066375732
+Loggerhead Shrike,2,bird,0.5064681768417358
+Loggerhead Shrike,3,white underparts,0.4756840169429779
+Loggerhead Shrike,4,bird body,0.3714035749435425
+Loggerhead Shrike,5,brown and white swallow,0.23735229671001434
+Great Grey Shrike,1,bird belly,0.9558225870132446
+Great Grey Shrike,2,black mask across eyes,0.7243474125862122
+Great Grey Shrike,3,perched songbird with a long tail,0.35767507553100586
+Great Grey Shrike,4,red crest,0.20011606812477112
+Great Grey Shrike,5,black and white head pattern,0.19478808343410492
+Baird Sparrow,1,streaked breast,1.2615288496017456
+Baird Sparrow,2,buff-colored breast and crown stripe,0.8416948318481445
+Baird Sparrow,3,striped bird head,0.4790022671222687
+Baird Sparrow,4,speckled brown and white bird plumage,0.3248917758464813
+Baird Sparrow,5,jaeger with dark cap and white breast,0.3127172291278839
+Black throated Sparrow,1,black and white striped head pattern,0.880538821220398
+Black throated Sparrow,2,buff-colored breast and crown stripe,0.6833667159080505
+Black throated Sparrow,3,head with prominent eyebrow stripe,0.45367690920829773
+Black throated Sparrow,4,bird belly,0.23668822646141052
+Black throated Sparrow,5,singing bird,0.16609862446784973
+Brewer Sparrow,1,striped bird head,1.2575355768203735
+Brewer Sparrow,2,orange face patch and streaked breast,0.2732762396335602
+Brewer Sparrow,3,streaked brown chest feathers,0.054425887763500214
+Brewer Sparrow,4,singing bird,0.04825557395815849
+Brewer Sparrow,5,brown and white streaked avian plumage,0.03545193374156952
+Chipping Sparrow,1,reddish-brown crown,1.1833181381225586
+Chipping Sparrow,2,dark-grey head with white belly and pink bill,0.5043667554855347
+Chipping Sparrow,3,brown and white streaked passerine,0.48200723528862
+Chipping Sparrow,4,brown and white streaked avian plumage,0.41754618287086487
+Chipping Sparrow,5,streaked brown and white upperparts with gray nape,0.3665444552898407
+Clay colored Sparrow,1,brown and white streaked passerine,1.1592339277267456
+Clay colored Sparrow,2,striped bird head,0.5935230255126953
+Clay colored Sparrow,3,yellow and black striped warbler,0.40391579270362854
+Clay colored Sparrow,4,passerine bird,0.215933158993721
+Clay colored Sparrow,5,black and white head pattern,0.10354562103748322
+House Sparrow,1,streaked brown chest feathers,1.1051812171936035
+House Sparrow,2,brown and white breast feathers,0.4293201267719269
+House Sparrow,3,brown and white swallow,0.09029849618673325
+Field Sparrow,1,streaked brown and white upperparts with gray nape,1.1861578226089478
+Field Sparrow,2,streaked brown chest feathers,0.3428690731525421
+Field Sparrow,3,passerine bird chest and head,0.21520300209522247
+Field Sparrow,4,brown streaked plumage,0.1788061410188675
+Field Sparrow,5,brown streaked breast,0.10086149722337723
+Fox Sparrow,1,reddish-brown spotted breast plumage,1.3608613014221191
+Fox Sparrow,2,streaked breast,0.7173624634742737
+Fox Sparrow,3,brown spotted underparts,0.4450776278972626
+Fox Sparrow,4,ground foraging bird,0.2728732228279114
+Fox Sparrow,5,brown bird,0.1516544073820114
+Grasshopper Sparrow,1,buff-colored breast and crown stripe,1.3455307483673096
+Grasshopper Sparrow,2,perched songbird,0.340896338224411
+Grasshopper Sparrow,3,brown and white streaked passerine,0.25164467096328735
+Grasshopper Sparrow,4,bird,0.06290464848279953
+Harris Sparrow,1,black crown and pink bill,1.3016107082366943
+Harris Sparrow,2,head with prominent eyebrow stripe,0.3399077355861664
+Harris Sparrow,3,brown streaked plumage,0.3384515941143036
+Henslow Sparrow,1,buff-colored head with dark eyeline and striped back,0.9054825305938721
+Henslow Sparrow,2,streaked breast,0.2751007080078125
+Henslow Sparrow,3,brown and white streaked passerine,0.25307074189186096
+Henslow Sparrow,4,marsh wren,0.24881324172019958
+Henslow Sparrow,5,speckled brown and white bird plumage,0.2431752234697342
+Le Conte Sparrow,1,buff-colored facial pattern with dark eyestripe,1.1646413803100586
+Le Conte Sparrow,2,black and white head pattern,0.445244163274765
+Le Conte Sparrow,3,bird,0.4195462465286255
+Le Conte Sparrow,4,orange face patch and streaked breast,0.2742266058921814
+Lincoln Sparrow,1,streaked breast,1.3068559169769287
+Lincoln Sparrow,2,ground-foraging songbird,0.5461589097976685
+Lincoln Sparrow,3,striped bird head,0.3285956084728241
+Lincoln Sparrow,4,brown barred plumage,0.3152061402797699
+Lincoln Sparrow,5,buff-colored head with dark eyeline and striped back,0.3041004240512848
+Nelson Sharp tailed Sparrow,1,blue and white bird,0.8015870451927185
+Nelson Sharp tailed Sparrow,2,buff-colored facial pattern with dark eyestripe,0.6797582507133484
+Nelson Sharp tailed Sparrow,3,orange face patch and streaked breast,0.610214352607727
+Nelson Sharp tailed Sparrow,4,orange wing patch,0.4306798577308655
+Nelson Sharp tailed Sparrow,5,streaked underparts,0.3204490840435028
+Savannah Sparrow,1,streaked breast,1.1418505907058716
+Savannah Sparrow,2,reddish-brown spotted breast plumage,0.7078306674957275
+Savannah Sparrow,3,yellow breast with black streaking,0.5349733829498291
+Savannah Sparrow,4,yellow crown spot,0.5007407069206238
+Savannah Sparrow,5,yellow breast with black v-shaped collar,0.4862007796764374
+Seaside Sparrow,1,yellow crown spot,0.9324869513511658
+Seaside Sparrow,2,grey and white underparts,0.42914435267448425
+Seaside Sparrow,3,black plumage,0.41303783655166626
+Seaside Sparrow,4,brown and white swallow,0.2801274359226227
+Seaside Sparrow,5,yellowish bill,0.2636982500553131
+Song Sparrow,1,streaked breast,1.1990549564361572
+Song Sparrow,2,reddish-brown spotted breast plumage,0.6625593304634094
+Song Sparrow,3,brown and white streaked plumage on tree trunk,0.4689862132072449
+Song Sparrow,4,reddish-brown crown,0.380737841129303
+Song Sparrow,5,singing bird,0.2656666338443756
+Tree Sparrow,1,reddish-brown crown,1.3000746965408325
+Tree Sparrow,2,streaked brown and white upperparts with gray nape,0.4575798511505127
+Tree Sparrow,3,brown bird wing feathers,0.40181267261505127
+Tree Sparrow,4,brown and white breast feathers,0.32361409068107605
+Tree Sparrow,5,yellow underparts,0.29385891556739807
+Vesper Sparrow,1,bird breast with heavy spotting,0.8951370120048523
+Vesper Sparrow,2,streaked breast,0.6286253929138184
+Vesper Sparrow,3,dark-grey head with white belly and pink bill,0.6200215220451355
+Vesper Sparrow,4,streaked brown and white upperparts with gray nape,0.5236135721206665
+Vesper Sparrow,5,yellowish underparts with wing bars,0.31672561168670654
+White crowned Sparrow,1,white crown with black stripes,1.688000202178955
+White crowned Sparrow,2,yellow eyebrow or lores,0.2260584682226181
+White crowned Sparrow,3,brown bird wing feathers,0.00173230713699013
+White throated Sparrow,1,yellow eyebrow or lores,1.3582631349563599
+White throated Sparrow,2,streaked brown chest feathers,0.4268878698348999
+White throated Sparrow,3,brown bird wing feathers,0.21669234335422516
+White throated Sparrow,4,ground foraging bird,0.18442566692829132
+White throated Sparrow,5,brown and white streaked avian plumage,0.14624659717082977
+Cape Glossy Starling,1,iridescent plumage,1.08840811252594
+Cape Glossy Starling,2,blackbird head and chest,0.719184398651123
+Cape Glossy Starling,3,yellow eye,0.4750761389732361
+Cape Glossy Starling,4,iridescent blue feathers,0.231196328997612
+Bank Swallow,1,brown and white swallow,0.7778655290603638
+Bank Swallow,2,brown and white breast feathers,0.6208227276802063
+Bank Swallow,3,blue and white swallow,0.5809156894683838
+Bank Swallow,4,yellowish bill,0.3892725110054016
+Bank Swallow,5,dark-grey head with white belly and pink bill,0.3822467029094696
+Barn Swallow,1,reddish-brown throat and face patch,1.5122183561325073
+Barn Swallow,2,pelagic seabirds,0.3339395821094513
+Barn Swallow,3,red throat,0.2978352904319763
+Barn Swallow,4,black plumage,0.20927734673023224
+Barn Swallow,5,bird wing,0.1339276283979416
+Cliff Swallow,1,reddish-brown throat and face patch,1.1904942989349365
+Cliff Swallow,2,brown and white swallow,0.6705789566040039
+Cliff Swallow,3,red eye and head crest,0.30618274211883545
+Cliff Swallow,4,black waterbird,0.2727079689502716
+Cliff Swallow,5,green kingfisher,0.22942841053009033
+Tree Swallow,1,blue and white swallow,1.076505422592163
+Tree Swallow,2,iridescent plumage,0.9782850742340088
+Tree Swallow,3,bird chest and belly,0.22012582421302795
+Tree Swallow,4,iridescent blue feathers,0.05987229570746422
+Scarlet Tanager,1,red bird body,1.1722633838653564
+Scarlet Tanager,2,yellow and black plumage,0.017896810546517372
+Summer Tanager,1,solid bright red bird,1.0278098583221436
+Artic Tern,1,red bill,0.9579364061355591
+Artic Tern,2,dark-grey head with white belly and pink bill,0.8018079400062561
+Artic Tern,3,white belly,0.47776052355766296
+Artic Tern,4,red-footed bird,0.3112712800502777
+Artic Tern,5,streaked brown chest feathers,0.28898751735687256
+Black Tern,1,black head and grey body bird,0.940025806427002
+Black Tern,2,hooked bill,0.395661860704422
+Black Tern,3,heavy-bodied gray and white seabird with a stout hooked bill,0.37256336212158203
+Black Tern,4,brown and white streaked underparts,0.2750150263309479
+Black Tern,5,grey and white plumage with black wingtips,0.2716306746006012
+Caspian Tern,1,tern in flight,0.9826860427856445
+Caspian Tern,2,red bill,0.5957081317901611
+Caspian Tern,3,seabird,0.518174409866333
+Caspian Tern,4,white belly,0.40070444345474243
+Caspian Tern,5,heavy-bodied gray and white seabird with a stout hooked bill,0.22718504071235657
+Common Tern,1,red bill,0.6870601773262024
+Common Tern,2,red-footed bird,0.6540724039077759
+Common Tern,3,black cap,0.43838396668434143
+Common Tern,4,tern in flight,0.40184181928634644
+Common Tern,5,heavy-bodied gray and white seabird with a stout hooked bill,0.24735918641090393
+Elegant Tern,1,tern in flight,0.8367828130722046
+Elegant Tern,2,yellow bill,0.7504841685295105
+Elegant Tern,3,black head and grey body bird,0.5185951590538025
+Elegant Tern,4,red bill,0.42493557929992676
+Elegant Tern,5,bird belly,0.4152980148792267
+Forsters Tern,1,black cap,1.3241932392120361
+Forsters Tern,2,red bill,0.6047089695930481
+Forsters Tern,3,tern in flight,0.47774049639701843
+Forsters Tern,4,bird mask,0.39727017283439636
+Forsters Tern,5,flying bird,0.2782066762447357
+Least Tern,1,black cap,1.0282924175262451
+Least Tern,2,yellow bill,0.7598065733909607
+Least Tern,3,tern,0.40362441539764404
+Least Tern,4,ground,0.33961960673332214
+Least Tern,5,yellow breast and black face mask,0.3061244785785675
+Green tailed Towhee,1,rufous crown,1.5750805139541626
+Green tailed Towhee,2,ground-foraging songbird,0.36062371730804443
+Green tailed Towhee,3,brown and white streaked avian plumage,0.2676425576210022
+Green tailed Towhee,4,black facial mask on bird,0.22887521982192993
+Green tailed Towhee,5,ground bird with long tail,0.20500138401985168
+Brown Thrasher,1,brown spotted underparts,1.4130303859710693
+Brown Thrasher,2,ovenbird face and spotted breast,0.5041576027870178
+Brown Thrasher,3,yellow and black striped warbler,0.35402968525886536
+Brown Thrasher,4,ground foraging bird,0.174677774310112
+Brown Thrasher,5,seagull head,0.14791108667850494
+Sage Thrasher,1,bird breast with heavy spotting,1.4082194566726685
+Sage Thrasher,2,spotted bird chest,0.6720607876777649
+Sage Thrasher,3,gray and white breast with spotted and striped wing feathers,0.5262199640274048
+Sage Thrasher,4,singing bird,0.098723404109478
+Sage Thrasher,5,rock wren,0.04176350682973862
+Black capped Vireo,1,black cap and white eyering,1.0937480926513672
+Black capped Vireo,2,avian back or wing,0.3753048777580261
+Black capped Vireo,3,yellow underparts,0.35323625802993774
+Black capped Vireo,4,bird beak,0.3295421600341797
+Black capped Vireo,5,olive-green back and yellow-tinted underparts,0.25394392013549805
+Blue headed Vireo,1,olive-green back and yellow-tinted underparts,0.7613954544067383
+Blue headed Vireo,2,yellow breast and gray head,0.6512728333473206
+Blue headed Vireo,3,shaggy crest,0.5370105504989624
+Blue headed Vireo,4,tubenose seabird,0.4672102630138397
+Blue headed Vireo,5,black cap and white eyering,0.4491775631904602
+Philadelphia Vireo,1,yellow underparts,1.1273349523544312
+Philadelphia Vireo,2,yellow breast and throat,0.41573455929756165
+Philadelphia Vireo,3,long thin beak,0.3455429673194885
+Philadelphia Vireo,4,avian flank plumage,0.33655041456222534
+Philadelphia Vireo,5,yellow body,0.3194039762020111
+Red eyed Vireo,1,red eye with black eyebrow stripe,0.9476358890533447
+Red eyed Vireo,2,passerine bird,0.3994907736778259
+Red eyed Vireo,3,yellowish bill,0.3907776474952698
+Red eyed Vireo,4,perched songbird,0.33601903915405273
+Red eyed Vireo,5,hummingbird head,0.23002232611179352
+Warbling Vireo,1,yellow underparts,0.8994255065917969
+Warbling Vireo,2,yellow breast and gray head,0.4399685263633728
+Warbling Vireo,3,gray bird body,0.4147762656211853
+Warbling Vireo,4,passerine bird chest and head,0.39500483870506287
+Warbling Vireo,5,white breast and black crown,0.39211535453796387
+White eyed Vireo,1,yellowish throat and yellow spectacles,0.902802586555481
+White eyed Vireo,2,yellow eye,0.5130034685134888
+White eyed Vireo,3,yellow underparts and dark eyeline,0.3003230392932892
+White eyed Vireo,4,yellowish bill,0.2549712359905243
+White eyed Vireo,5,olive-green back and yellow-tinted underparts,0.2397201806306839
+Yellow throated Vireo,1,yellow breast and throat,1.2673288583755493
+Yellow throated Vireo,2,yellow bird,0.4778985381126404
+Yellow throated Vireo,3,black and white plumage,0.3424563705921173
+Yellow throated Vireo,4,olive-green back and yellow-tinted underparts,0.3280947208404541
+Yellow throated Vireo,5,yellowish underparts with wing bars,0.1718955934047699
+Bay breasted Warbler,1,chestnut flank patches,1.584601640701294
+Bay breasted Warbler,2,yellow bird,0.37812772393226624
+Bay breasted Warbler,3,yellowish-brown bird with a long tail and curved bill,0.31184008717536926
+Bay breasted Warbler,4,yellow breasted bird,0.24012471735477448
+Bay breasted Warbler,5,red bird,0.17286622524261475
+Black and white Warbler,1,black-and-white striped feathers,1.410237431526184
+Black and white Warbler,2,yellowish underparts with wing bars,0.1426030546426773
+Black and white Warbler,3,white breast and black crown,0.10456567257642746
+Black throated Blue Warbler,1,black and white plumage,1.1934478282928467
+Black throated Blue Warbler,2,blue bird,0.48318976163864136
+Black throated Blue Warbler,3,rufous flanks,0.38684678077697754
+Black throated Blue Warbler,4,blue and white plumage,0.3127245306968689
+Black throated Blue Warbler,5,glossy black plumage,0.30940884351730347
+Blue winged Warbler,1,yellow body,1.2047315835952759
+Blue winged Warbler,2,pelagic seabirds,0.3162398338317871
+Blue winged Warbler,3,yellow plumage,0.2721472382545471
+Blue winged Warbler,4,yellow bird,0.2538451552391052
+Blue winged Warbler,5,passerine bird,0.24950329959392548
+Canada Warbler,1,yellow breast with black necklace pattern,1.4871435165405273
+Canada Warbler,2,perched bird,0.30785518884658813
+Canada Warbler,3,avian back or wing,0.22527720034122467
+Canada Warbler,4,yellow underparts and dark eyeline,0.07631707191467285
+Canada Warbler,5,yellow breasted bird,0.051092181354761124
+Cape May Warbler,1,yellow breast with dark streaks,0.8239378333091736
+Cape May Warbler,2,yellow and black striped warbler,0.7423521876335144
+Cape May Warbler,3,yellow breast with black streaking,0.43558046221733093
+Cerulean Warbler,1,blue and white plumage,1.253161907196045
+Cerulean Warbler,2,blue bird,0.40985000133514404
+Cerulean Warbler,3,bird beak,0.3537476360797882
+Cerulean Warbler,4,brown and white streaked underparts,0.19905468821525574
+Cerulean Warbler,5,hummingbird head,0.12621301412582397
+Chestnut sided Warbler,1,chestnut flank patches,1.586525559425354
+Chestnut sided Warbler,2,yellowish throat and yellow spectacles,0.5369271636009216
+Chestnut sided Warbler,3,perched bird,0.33082249760627747
+Chestnut sided Warbler,4,hummingbird head,0.3232053220272064
+Chestnut sided Warbler,5,yellowish bill,0.3115011751651764
+Golden winged Warbler,1,yellow crown patch,1.5282113552093506
+Golden winged Warbler,2,yellow plumage,0.344073623418808
+Golden winged Warbler,3,white wing,0.27836185693740845
+Golden winged Warbler,4,bird chest and belly,0.2052352875471115
+Golden winged Warbler,5,perched bird,0.14796267449855804
+Hooded Warbler,1,hooded warbler head,1.7050809860229492
+Hooded Warbler,2,yellow plumage,1.0039496421813965
+Hooded Warbler,3,yellow breast and black face mask,0.3859502077102661
+Hooded Warbler,4,red eye with black eyebrow stripe,0.12032470107078552
+Kentucky Warbler,1,hooded warbler head pattern,1.407821536064148
+Kentucky Warbler,2,black and yellow head stripes,0.2869785726070404
+Kentucky Warbler,3,perched songbird,0.282585084438324
+Kentucky Warbler,4,pelagic seabirds,0.031210782006382942
+Magnolia Warbler,1,yellow breast with black necklace pattern,1.1403512954711914
+Magnolia Warbler,2,yellow breast with black streaking,0.7399987578392029
+Magnolia Warbler,3,yellow breast and gray head,0.4610427916049957
+Magnolia Warbler,4,yellow and black striped warbler,0.19468675553798676
+Magnolia Warbler,5,blue bird wing,0.18065087497234344
+Mourning Warbler,1,yellow breast and throat with black patch,1.5028655529022217
+Mourning Warbler,2,olive-green bird wing,0.37100696563720703
+Mourning Warbler,3,passerine bird held in hand,0.3267504870891571
+Mourning Warbler,4,avian back or wing,0.2880905866622925
+Mourning Warbler,5,yellow plumage,0.15780004858970642
+Myrtle Warbler,1,yellow rump,1.0947321653366089
+Myrtle Warbler,2,streaked breast,0.43381088972091675
+Myrtle Warbler,3,streaked brown and white upperparts with gray nape,0.31889545917510986
+Myrtle Warbler,4,passerine wing bars,0.30596938729286194
+Myrtle Warbler,5,yellow breast with dark streaks,0.18326082825660706
+Nashville Warbler,1,yellow breast and gray head,0.9102092981338501
+Nashville Warbler,2,yellow plumage,0.5731391906738281
+Nashville Warbler,3,yellow breast and throat,0.3951408565044403
+Nashville Warbler,4,yellow breast and throat with black patch,0.31908392906188965
+Nashville Warbler,5,yellow breasted bird,0.3134273588657379
+Orange crowned Warbler,1,yellow plumage,1.100767970085144
+Orange crowned Warbler,2,yellow bird,0.3079639673233032
+Orange crowned Warbler,3,yellow underparts,0.2909177541732788
+Orange crowned Warbler,4,olive-green bird wing,0.2849281132221222
+Orange crowned Warbler,5,brown barred plumage,0.23030240833759308
+Palm Warbler,1,yellow breast,1.0421513319015503
+Palm Warbler,2,yellow crown spot,0.5949070453643799
+Palm Warbler,3,yellow rump,0.4935813248157501
+Palm Warbler,4,avian flank plumage,0.48774048686027527
+Palm Warbler,5,black and white head pattern,0.36362922191619873
+Pine Warbler,1,yellow bird,0.9842669367790222
+Pine Warbler,2,yellow breast with dark streaks,0.466550350189209
+Pine Warbler,3,yellow body,0.3225957751274109
+Pine Warbler,4,brown streaked breast,0.26575836539268494
+Pine Warbler,5,bright avian plumage,0.15269224345684052
+Prairie Warbler,1,yellow eyebrow stripe,1.6680711507797241
+Prairie Warbler,2,bird beak,0.21968971192836761
+Prairie Warbler,3,perched songbird,0.16407665610313416
+Prothonotary Warbler,1,black cap,1.2638800144195557
+Prothonotary Warbler,2,yellow body,0.9495291709899902
+Prothonotary Warbler,3,blue bird wing,0.49119865894317627
+Prothonotary Warbler,4,yellow breast and throat,0.3205746114253998
+Prothonotary Warbler,5,bright avian plumage,0.24634575843811035
+Swainson Warbler,1,passerine bird chest and head,0.6650793552398682
+Swainson Warbler,2,passerine bird chest,0.569635272026062
+Swainson Warbler,3,head with prominent eyebrow stripe,0.4471130967140198
+Swainson Warbler,4,brown patterned bird chest,0.40067780017852783
+Swainson Warbler,5,bird head,0.29723507165908813
+Tennessee Warbler,1,yellow underparts,1.0432963371276855
+Tennessee Warbler,2,red eye with black eyebrow stripe,0.780189573764801
+Tennessee Warbler,3,black head,0.5402405858039856
+Tennessee Warbler,4,yellow plumage,0.43321624398231506
+Tennessee Warbler,5,yellow bird,0.35772085189819336
+Wilson Warbler,1,black cap,1.6830474138259888
+Wilson Warbler,2,yellow bird,0.5971517562866211
+Wilson Warbler,3,yellow plumage,0.5579949617385864
+Wilson Warbler,4,hooded warbler head pattern,0.40110525488853455
+Wilson Warbler,5,yellow and black plumage,0.21709953248500824
+Worm eating Warbler,1,olive-green bird wing,0.8357973098754883
+Worm eating Warbler,2,black and yellow head stripes,0.7810901403427124
+Worm eating Warbler,3,yellow underparts,0.5946969985961914
+Worm eating Warbler,4,bird beak,0.2598699927330017
+Worm eating Warbler,5,yellowish-brown bird with a long tail and curved bill,0.1368616223335266
+Yellow Warbler,1,black cap,1.0562174320220947
+Yellow Warbler,2,yellow and black striped warbler,0.499933660030365
+Yellow Warbler,3,yellow plumage,0.4740953743457794
+Yellow Warbler,4,buff-colored facial pattern with dark eyestripe,0.37350988388061523
+Yellow Warbler,5,perched bird,0.21423694491386414
+Northern Waterthrush,1,white eyebrow stripe,1.3378777503967285
+Northern Waterthrush,2,streaked breast,0.9227102398872375
+Northern Waterthrush,3,bird beak,0.3871864676475525
+Northern Waterthrush,4,glossy black plumage,0.3532860279083252
+Northern Waterthrush,5,yellowish underparts with wing bars,0.3265782296657562
+Louisiana Waterthrush,1,white eyebrow stripe,1.5482187271118164
+Louisiana Waterthrush,2,black-and-white striped feathers,0.634772777557373
+Louisiana Waterthrush,3,bird body,0.6155804991722107
+Louisiana Waterthrush,4,passerine wing bars,0.35129478573799133
+Louisiana Waterthrush,5,ground-dwelling bird,0.3092910349369049
+Bohemian Waxwing,1,yellow wing-bar,1.0273874998092651
+Bohemian Waxwing,2,yellow belly and crest,0.8591052889823914
+Bohemian Waxwing,3,yellow bill,0.008531037718057632
+Cedar Waxwing,1,yellow belly and crest,1.111232876777649
+Cedar Waxwing,2,passerine bird chest and head,0.39055514335632324
+Cedar Waxwing,3,bird body with wings and tail,0.17771708965301514
+Cedar Waxwing,4,bird head profile,0.13971646130084991
+Cedar Waxwing,5,bird mask,0.0894518569111824
+American Three toed Woodpecker,1,black and white barred back,1.0410258769989014
+American Three toed Woodpecker,2,bird beak,0.3453889489173889
+American Three toed Woodpecker,3,bird nest,0.21153739094734192
+American Three toed Woodpecker,4,black and white spotted or barred plumage on a bird,0.19608299434185028
+American Three toed Woodpecker,5,black and white spotted plumage,0.13111355900764465
+Pileated Woodpecker,1,pileated woodpecker head,1.0171059370040894
+Pileated Woodpecker,2,red crest,0.33240658044815063
+Pileated Woodpecker,3,black and white spotted or barred plumage on a bird,0.2309715747833252
+Pileated Woodpecker,4,bird nest,0.19029536843299866
+Pileated Woodpecker,5,red head,0.10192840546369553
+Red bellied Woodpecker,1,red-bellied woodpecker,1.3964813947677612
+Red bellied Woodpecker,2,small brownish bird with barred wings,0.2276260107755661
+Red cockaded Woodpecker,1,black and white spotted plumage,0.8034303784370422
+Red cockaded Woodpecker,2,black and white spotted or barred plumage on a bird,0.5416242480278015
+Red cockaded Woodpecker,3,nightjar,0.49663761258125305
+Red cockaded Woodpecker,4,bird,0.14040933549404144
+Red headed Woodpecker,1,red head,1.4937684535980225
+Red headed Woodpecker,2,blue-gray and white crested kingfisher head,0.40751978754997253
+Red headed Woodpecker,3,bird body with wings and tail,0.31993067264556885
+Red headed Woodpecker,4,bird chest and belly,0.2393261343240738
+Red headed Woodpecker,5,black and white spotted or barred plumage on a bird,0.20515894889831543
+Downy Woodpecker,1,black and white spotted woodpecker,1.3821253776550293
+Downy Woodpecker,2,black and white spotted or barred plumage on a bird,0.0700995922088623
+Bewick Wren,1,white eyebrow stripe,1.3018176555633545
+Bewick Wren,2,gray bird body,0.5074207782745361
+Bewick Wren,3,reddish-brown crown,0.49869829416275024
+Bewick Wren,4,streaked brown chest feathers,0.487203449010849
+Bewick Wren,5,red eye with black eyebrow stripe,0.3817867934703827
+Cactus Wren,1,spotted bird chest,1.028957724571228
+Cactus Wren,2,caprimulgiform bird,0.716401994228363
+Cactus Wren,3,grey and white underparts,0.3268616199493408
+Cactus Wren,4,speckled brown and white bird plumage,0.17372582852840424
+Cactus Wren,5,spotted breast feathers,0.13755853474140167
+Carolina Wren,1,white eyebrow stripe,1.7078475952148438
+Carolina Wren,2,bird nest,0.23794780671596527
+Carolina Wren,3,small brownish bird with barred wings,0.20772604644298553
+Carolina Wren,4,duck,0.19553039968013763
+Carolina Wren,5,passerine bird chest and head,0.1923627257347107
+House Wren,1,rock wren,0.9270483255386353
+House Wren,2,brown barred plumage,0.7550596594810486
+House Wren,3,marsh wren,0.5752730369567871
+House Wren,4,yellow breast and gray head,0.44661107659339905
+House Wren,5,brown bird,0.33262190222740173
+Marsh Wren,1,marsh wren,1.1951570510864258
+Marsh Wren,2,ground-foraging songbird,0.6371914744377136
+Marsh Wren,3,perched bird,0.1910114884376526
+Marsh Wren,4,streaked underparts,0.1513018012046814
+Marsh Wren,5,small brownish bird with barred wings,0.049406975507736206
+Rock Wren,1,rock wren,1.3399356603622437
+Rock Wren,2,brown and white speckled breast,0.2936549782752991
+Rock Wren,3,passerine bird chest,0.008025387302041054
+Winter Wren,1,brown barred plumage,1.1907638311386108
+Winter Wren,2,bird head,0.3875870108604431
+Winter Wren,3,brown and white speckled breast,0.3047769367694855
+Winter Wren,4,snow background,0.23648570477962494
+Winter Wren,5,brown bird,0.05546395108103752
+Common Yellowthroat,1,yellow breast and black face mask,1.1088570356369019
+Common Yellowthroat,2,yellow breast and throat,0.7644662857055664
+Common Yellowthroat,3,ground-foraging songbird,0.3058798611164093
+Common Yellowthroat,4,long thin beak,0.29188475012779236

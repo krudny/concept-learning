@@ -1,0 +1,11 @@
+{
+  "backbone": "resnet18_cub",
+  "checkpoint": "outputs/model/model.pt",
+  "val_split": 0.1,
+  "seed": 42,
+  "classifier_accuracy": {
+    "train": 0.9987022617723397,
+    "val": 0.7383333333333333,
+    "test": 0.722126337590611
+  }
+}

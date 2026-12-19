@@ -4,16 +4,18 @@ import matplotlib
 
 matplotlib.use("Agg")
 import numpy as np
+import pandas as pd
 import pytest
 import torch
 from PIL import Image
+from sklearn.linear_model import LogisticRegression
 from torchvision import models
 
 from concept_learning import data
 from concept_learning.models import wrap_torchvision_resnet
 from concept_learning.purity import class_purity
 from concept_learning.sae import SparseAutoencoder, sae_loss
-from concept_learning.scripts import extract_activations, sweep_sae, train_classifier, train_sae
+from concept_learning.scripts import extract_activations, sweep_sae, train_classifier, train_concept_classifier, train_sae
 from concept_learning.topk import NeuronExplorer
 
 N_CLASSES = 4
@@ -106,3 +108,40 @@ def test_pipeline_end_to_end(fake_cub, tmp_path):
     summary = json.loads((tmp_path / "sweep" / "summary.json").read_text())
     assert [row["l1_coefficient"] for row in summary] == [0.001, 0.01]
     assert (tmp_path / "sweep" / "l1_0.01" / "sae.pt").exists()
+
+    concept_dir = tmp_path / "concepts"
+    concept_dir.mkdir()
+    (concept_dir / "run_info.json").write_text(json.dumps({"sae_dir": str(tmp_path / "sae")}))
+    kept = explorer.kept_indices[:6]
+    pd.DataFrame(
+        [{"neuron": n, "concept_name": f"c{i}", "concept_id": i // 2, "merged_name": f"merged_{i // 2}"} for i, n in enumerate(kept)]
+    ).to_csv(concept_dir / "concept_names_merged.csv", index=False)
+
+    train_concept_classifier.main([*common, "--concept-dir", str(concept_dir), "--output-dir", str(tmp_path / "concept_clf")])
+    clf_metrics = json.loads((tmp_path / "concept_clf" / "metrics.json").read_text())
+    assert clf_metrics["n_concepts"] == len(set(i // 2 for i in range(len(kept))))
+    predicted, actual, top_contribs = train_concept_classifier.explain(tmp_path / "concept_clf", 0, split="test", top=2)
+    assert 0 <= predicted < N_CLASSES and 0 <= actual < N_CLASSES and len(top_contribs) == 2
+
+
+def test_fit_l1_logistic_matches_sklearn():
+    rng = np.random.default_rng(0)
+    n, d, k = 120, 20, 4
+    x = rng.standard_normal((n, d)).astype(np.float32)
+    w_true = (rng.random((k, d)) < 0.25) * rng.standard_normal((k, d)) * 2.0
+    y = np.argmax(x @ w_true.T + rng.gumbel(size=(n, k)), axis=1).astype(np.int64)
+
+    C = 0.2
+    sk = LogisticRegression(l1_ratio=1, solver="saga", C=C, max_iter=5000, tol=1e-6).fit(x, y)
+    devices = ["cpu"] + (["cuda"] if torch.cuda.is_available() else [])
+    for dev in devices:
+        coef, intercept = train_concept_classifier.fit_l1_logistic(x, y, C, k, torch.device(dev), max_iter=5000, tol=1e-6)
+        assert (coef == 0).any(), "L1 regularization should produce exact zeros"
+
+        def objective(w, b):
+            logits = torch.as_tensor(x @ w.T + b, dtype=torch.float64)
+            ce = torch.nn.functional.cross_entropy(logits, torch.as_tensor(y, dtype=torch.long)).item()
+            return ce + np.abs(w).sum() / (n * C)
+
+        assert np.isclose(objective(coef, intercept), objective(sk.coef_, sk.intercept_), rtol=1e-4, atol=1e-4)
+        assert train_concept_classifier.accuracy(x, y, coef, intercept) == pytest.approx(sk.score(x, y), abs=0.02)

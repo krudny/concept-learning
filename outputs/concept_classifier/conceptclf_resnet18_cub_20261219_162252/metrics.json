@@ -1,0 +1,52 @@
+{
+  "best": {
+    "C": 0.3,
+    "train_accuracy": 0.9753429736744531,
+    "val_accuracy": 0.6416666666666667,
+    "test_accuracy": 0.6406627545736969,
+    "avg_concepts_per_class": 8.865
+  },
+  "by_C": [
+    {
+      "C": 0.01,
+      "train_accuracy": 0.7030033370411568,
+      "val_accuracy": 0.5483333333333333,
+      "test_accuracy": 0.5448740075940628,
+      "avg_concepts_per_class": 1.175
+    },
+    {
+      "C": 0.03,
+      "train_accuracy": 0.8090470893585465,
+      "val_accuracy": 0.59,
+      "test_accuracy": 0.5959613393165344,
+      "avg_concepts_per_class": 2.03
+    },
+    {
+      "C": 0.1,
+      "train_accuracy": 0.9087875417130145,
+      "val_accuracy": 0.6033333333333334,
+      "test_accuracy": 0.6313427683810838,
+      "avg_concepts_per_class": 4.6
+    },
+    {
+      "C": 0.3,
+      "train_accuracy": 0.9753429736744531,
+      "val_accuracy": 0.6416666666666667,
+      "test_accuracy": 0.6406627545736969,
+      "avg_concepts_per_class": 8.865
+    },
+    {
+      "C": 1.0,
+      "train_accuracy": 0.9990730441230997,
+      "val_accuracy": 0.63,
+      "test_accuracy": 0.6430790472903003,
+      "avg_concepts_per_class": 12.84
+    }
+  ],
+  "resnet_accuracy": {
+    "train": 0.9987022617723397,
+    "val": 0.7383333333333333,
+    "test": 0.722126337590611
+  },
+  "n_concepts": 260
+}

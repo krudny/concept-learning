@@ -1,0 +1,50 @@
+{
+  "sae_dir": "outputs/sae/sae_resnet18_cub_l1_0.004",
+  "model": "gemini-3.5-flash-lite",
+  "config": {
+    "val_split": 0.1,
+    "seed": 42,
+    "num_workers": 4,
+    "clf_imagenet_init": true,
+    "clf_epochs": 40,
+    "clf_batch_size": 64,
+    "clf_lr": 0.01,
+    "clf_head_lr": 0.1,
+    "clf_momentum": 0.9,
+    "clf_weight_decay": 0.0001,
+    "sae_expansion_factor": 1,
+    "sae_l1_coefficient": 0.008,
+    "sae_l1_sweep": [
+      0.0005,
+      0.001,
+      0.002,
+      0.004,
+      0.008,
+      0.016
+    ],
+    "sae_learning_rate": 0.0001,
+    "sae_batch_size": 32,
+    "sae_epochs": 1000,
+    "sae_patience": 50,
+    "sae_ce_drop_tolerance": 0.005,
+    "sae_min_active_images": 25,
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_embedding_model": "gemini-embedding-001",
+    "llm_rpm": 8,
+    "llm_rpd": 450,
+    "naming_n_active": 10,
+    "naming_n_inactive": 10,
+    "naming_top_classes": 5,
+    "merge_similarity_threshold": 0.95,
+    "concept_clf_C": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0
+    ]
+  },
+  "system_prompt": "You are an expert in ornithology.",
+  "prompt_before_images": "We're studying a neuron in a neural network. The neuron responds to a specific visual concept.\nYou will be shown a series of images with their corresponding activation value for that neuron.\nThe highly activating regions are highlighted. The rest of the image is intentionally darkened.\nYour task is to identify the common visual concept in the highlighted regions of the high-activation images that is absent from the zero-activation images.\nThis concept should be present in every image with positive activation but not in those with zero activation.\n",
+  "prompt_after_images": "Now that you've analyzed the images, provide just a concept name, phrased as concisely as possible while keeping necessary distinguishing details.\nName the visual attribute or combination of attributes that clearly appears to cause the activation, rather than describing the full images or including weak or incidental correlations. Avoid vague names like 'distinctive pattern'.\nReturn a JSON object with one key, concept_name.\nConsider that the neuron mostly activates with images of the following classes: {classes}. The concept name must not be equal to any of these classes.\nThe darkening is only a visualization aid, so do not treat its shape as part of the concept or darkened content as evidence for activation.\nUse the bright regions in high-activation images to identify the concept, and use the zero-activation images to test whether that same concept is selective.\n"
+}
