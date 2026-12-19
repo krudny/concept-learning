@@ -1,0 +1,25 @@
+{
+  "input_dim": 512,
+  "n_neurons": 512,
+  "epochs_trained": 475,
+  "best_epoch": 425,
+  "best_val_total_loss": 0.2904187885920207,
+  "train_reconstruction_loss": 0.1343856335161437,
+  "val_reconstruction_loss": 0.18261098623275757,
+  "train_avg_l0": 20.7645532051457,
+  "val_avg_l0": 23.46833335876465,
+  "pruning": {
+    "total_neurons": 512,
+    "kept_neurons": 358,
+    "pruned_neurons": 154,
+    "selected_activation_count_threshold": 165,
+    "min_active_images": 25,
+    "ce_drop_tolerance": 0.005,
+    "baseline_recovered_loss": 0.9519507818700158,
+    "baseline_recovered_accuracy": 0.9045454534270233,
+    "selected_recovered_loss": 0.9495809735322122,
+    "recovered_loss_drop": 0.002369808337803647,
+    "selected_recovered_accuracy": 0.8977272783086265,
+    "recovered_accuracy_drop": 0.006818175118396774
+  }
+}

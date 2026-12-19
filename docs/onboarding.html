@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept learning onboarding</title>
+<meta name="claude:search" content="Przewodnik po repozytorium concept-learning: jak ResNet-18, Sparse Autoencoder i LLM razem odkrywają i nazywają pojęcia wizualne na zbiorze ptaków CUB-200-2011. Diagram całego przepływu, polecenia do uruchomienia i opis każdej funkcji moduł po module. Coś w rodzaju dokumentacji wdrożeniowej projektu ML.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#ffffff,#1d1f22);--ink:light-dark(#111214,#ecedef);--mute:light-dark(#55585e,#a3a7ae);--line:light-dark(#c9cbcf,#34373c);--acc:#ff4f00;--acc2:light-dark(#c23c00,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:500;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-weight:500;font-size:clamp(26px,3.2vw,36px);line-height:1.1;margin:0 0 18px;letter-spacing:-.01em}
+h3{font-weight:700;font-size:18px;margin:28px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;max-width:72ch}
+.mute{color:var(--mute)}
+code{font:14px/1.5 "Geist Mono",ui-monospace,monospace;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0;font:13.5px/1.6 "Geist Mono",ui-monospace,monospace}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto;display:flex;gap:4px;white-space:nowrap;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px)}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+.scroll a:hover,.scroll a:focus-visible{background:var(--panel);outline:2px solid var(--acc);outline-offset:-2px}
+figure{margin:24px 0 0}
+figure svg{width:100%;height:auto;display:block;color:var(--ink)}
+.diag{overflow-x:auto}
+.diag svg{min-width:760px}
+figcaption{color:var(--mute);font-size:14.5px;margin-top:10px;max-width:80ch}
+.dark{background:var(--panel);border-block:1px solid var(--line)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+.figs div{background:var(--panel);padding:16px 18px}
+.figs b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:500;line-height:1.1}
+.figs span{color:var(--mute);font-size:14.5px}
+.figs .hot b{color:var(--acc2)}
+.steps{display:grid;gap:18px;margin-top:8px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;align-items:start;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:820px){.step{grid-template-columns:minmax(0,1fr)}}
+.step h3{margin:0 0 6px}
+.step p{font-size:15.5px}
+.cmd{position:relative}
+.cmd button{position:absolute;top:8px;right:8px;font:500 13px Geist,sans-serif;padding:6px 10px;min-height:32px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.cmd button:focus-visible{outline:2px solid var(--acc)}
+.cmd pre{padding-right:72px}
+.mod{border-top:2px solid var(--ink);padding-top:14px;margin-top:34px}
+.mod h3{margin:0 0 4px;font:500 20px "Geist Mono",monospace}
+.mod>p{color:var(--mute);font-size:15.5px}
+dl{margin:10px 0 0;display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+dt{font:500 14px/1.5 "Geist Mono",monospace;padding-right:16px;overflow-wrap:anywhere}
+dd{font-size:15.5px}
+@media(max-width:640px){dl{grid-template-columns:minmax(0,1fr)}dt{border-bottom:0;padding-bottom:0}}
+.tag{display:inline-block;font-size:12.5px;padding:1px 7px;border-radius:4px;background:var(--acc);color:#fff;margin-left:6px;vertical-align:2px}
+.tree{font:13.5px/1.7 "Geist Mono",monospace}
+.note{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:18px 0;max-width:80ch}
+.state{display:grid;gap:6px;margin-top:10px}
+.bar{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) 5.5rem;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i s{display:block;height:100%;background:var(--ink)}
+.bar.hot i s{background:var(--acc)}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr) 4.5rem}.bar i{grid-column:1/-1;grid-row:2}}
+footer{font-size:14px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Concept learning: jak to działa od zdjęcia do wyjaśnienia</h1>
+<p class="lead">Bierzemy ResNet-18 wytrenowany na 200 gatunkach ptaków i rozkładamy jego 512-wymiarowy embedding Sparse Autoencoderem na rzadkie cechy (neurony SAE). Każdy neuron, który przetrwa przycinanie, dostaje nazwę od Gemini. Podobne nazwy scalamy w pojęcia, a na pojęciach uczymy rzadką regresję logistyczną, która mówi, <i>dlaczego</i> zdjęcie to dany gatunek.</p>
+<figure class="diag">
+<svg viewBox="0 0 1200 440" role="img" aria-label="Przepływ: zdjęcia CUB przechodzą przez ResNet-18 do embeddingu 512, SAE koduje go w 512 neuronów, przycinanie zostawia 358. Dla każdego neuronu Top-K zdjęć z maską idzie do Gemini, który zwraca nazwę. Nazwy są scalane przez embeddingi w pojęcia, a regresja L1 na pojęciach przewiduje klasę i jej uzasadnienie.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff4f00"/></marker>
+</defs>
+<g font-family="Geist,system-ui,sans-serif" font-size="13" fill="currentColor">
+<text x="0" y="18" font-size="13" opacity=".6">POZIOM MINIMUM · bez LLM</text>
+<text x="0" y="248" font-size="13" opacity=".6">POZIOM AMBITNY · Gemini, darmowy tier</text>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="0" y="40" width="150" height="120" rx="6"/>
+<rect x="250" y="40" width="160" height="120" rx="6"/>
+<rect x="510" y="40" width="160" height="120" rx="6"/>
+<rect x="770" y="40" width="170" height="120" rx="6"/>
+<rect x="1040" y="40" width="160" height="120" rx="6"/>
+<rect x="0" y="270" width="190" height="130" rx="6"/>
+<rect x="290" y="270" width="190" height="130" rx="6" stroke="#ff4f00" stroke-width="2.5"/>
+<rect x="580" y="270" width="180" height="130" rx="6"/>
+<rect x="860" y="270" width="140" height="130" rx="6"/>
+<rect x="1080" y="270" width="120" height="130" rx="6"/>
+</g>
+<g fill="currentColor" opacity=".14">
+<rect x="20" y="70" width="34" height="34" rx="3"/><rect x="58" y="70" width="34" height="34" rx="3"/><rect x="96" y="70" width="34" height="34" rx="3"/>
+<rect x="270" y="72" width="16" height="44"/><rect x="290" y="78" width="16" height="38"/><rect x="310" y="84" width="16" height="32"/><rect x="330" y="90" width="16" height="26"/><rect x="350" y="96" width="16" height="20"/><rect x="370" y="100" width="16" height="16"/>
+</g>
+<g fill="currentColor">
+<rect x="530" y="96" width="4" height="20"/><rect x="540" y="84" width="4" height="32"/><rect x="550" y="102" width="4" height="14"/><rect x="560" y="90" width="4" height="26"/><rect x="570" y="80" width="4" height="36"/><rect x="580" y="98" width="4" height="18"/><rect x="590" y="88" width="4" height="28"/><rect x="600" y="104" width="4" height="12"/><rect x="610" y="92" width="4" height="24"/><rect x="620" y="86" width="4" height="30"/><rect x="630" y="100" width="4" height="16"/><rect x="640" y="94" width="4" height="22"/>
+<rect x="790" y="114" width="4" height="2"/><rect x="800" y="114" width="4" height="2"/><rect x="810" y="80" width="4" height="36"/><rect x="820" y="114" width="4" height="2"/><rect x="830" y="114" width="4" height="2"/><rect x="840" y="114" width="4" height="2"/><rect x="850" y="96" width="4" height="20"/><rect x="860" y="114" width="4" height="2"/><rect x="870" y="114" width="4" height="2"/><rect x="880" y="114" width="4" height="2"/><rect x="890" y="88" width="4" height="28"/><rect x="900" y="114" width="4" height="2"/><rect x="910" y="114" width="4" height="2"/>
+</g>
+<g font-family="Geist,system-ui,sans-serif" fill="currentColor" font-size="14" text-anchor="middle">
+<text x="75" y="130" font-weight="700">CUB-200-2011</text><text x="75" y="148" font-size="12" opacity=".7">5394 / 600 / 5794</text>
+<text x="330" y="138" font-weight="700">ResNet-18</text><text x="330" y="154" font-size="12" opacity=".7">layer4 7×7×512</text>
+<text x="590" y="138" font-weight="700">embedding 512</text><text x="590" y="154" font-size="12" opacity=".7">avgpool</text>
+<text x="855" y="138" font-weight="700">SAE · 512 neuronów</text><text x="855" y="154" font-size="12" opacity=".7">ReLU, L0 ≈ 21</text>
+<text x="1120" y="92" font-size="30" font-weight="500">358</text><text x="1120" y="116" font-weight="700">po przycięciu</text><text x="1120" y="134" font-size="12" opacity=".7">aktywne na &gt;165 zdj.</text>
+<text x="95" y="312" font-weight="700">Top-K + maska</text><text x="95" y="332" font-size="12" opacity=".75">10 aktywnych, tło × 0,2</text><text x="95" y="350" font-size="12" opacity=".75">10 nieaktywnych</text><text x="95" y="368" font-size="12" opacity=".75">(5 podobnych, 5 losowych)</text>
+<text x="385" y="312" font-weight="700" fill="#ff4f00">Gemini flash-lite</text><text x="385" y="332" font-size="12" opacity=".75">prompt z M-CBM</text><text x="385" y="350" font-size="12" opacity=".75">→ {"concept_name"}</text><text x="385" y="368" font-size="12" opacity=".75">przeciek klasy? ponów raz</text>
+<text x="670" y="312" font-weight="700">scalanie nazw</text><text x="670" y="332" font-size="12" opacity=".75">gemini-embedding-001</text><text x="670" y="350" font-size="12" opacity=".75">cos ≥ 0,95</text><text x="670" y="368" font-size="12" opacity=".75">składowe spójne</text>
+<text x="930" y="312" font-weight="700">regresja L1</text><text x="930" y="332" font-size="12" opacity=".75">suma aktywacji</text><text x="930" y="350" font-size="12" opacity=".75">w pojęciu, C po val</text>
+<text x="1140" y="312" font-weight="700">klasa</text><text x="1140" y="332" font-size="12" opacity=".75">+ top 5</text><text x="1140" y="350" font-size="12" opacity=".75">waga × cecha</text>
+</g>
+<g stroke="currentColor" stroke-width="1.5" marker-end="url(#ar)">
+<line x1="150" y1="100" x2="246" y2="100"/><line x1="410" y1="100" x2="506" y2="100"/><line x1="670" y1="100" x2="766" y2="100"/><line x1="940" y1="100" x2="1036" y2="100"/>
+<line x1="760" y1="335" x2="856" y2="335"/><line x1="1000" y1="335" x2="1076" y2="335"/>
+<path d="M1120 160 V210 H95 V266" fill="none"/>
+</g>
+<g stroke="#ff4f00" stroke-width="2" marker-end="url(#ao)"><line x1="190" y1="335" x2="286" y2="335"/><line x1="480" y1="335" x2="576" y2="335"/></g>
+<path d="M855 160 V196 H930 V266" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+<g font-family="Geist,system-ui,sans-serif" fill="currentColor" font-size="12" text-anchor="middle" opacity=".8">
+<text x="198" y="92">fine-tuning</text><text x="458" y="92">mean(H,W)</text><text x="718" y="92">encode</text><text x="988" y="92">prune</text>
+<text x="600" y="204">kept_indices, aktywacje train</text>
+<text x="238" y="327">20 zdjęć</text><text x="528" y="327">nazwa</text><text x="808" y="327">concept_id</text><text x="1038" y="327">logity</text>
+<text x="893" y="190">aktywacje train/val/test</text>
+</g>
+<g font-family="Geist,system-ui,sans-serif" fill="currentColor" font-size="12" opacity=".6">
+<text x="0" y="430">train_classifier · extract_activations · train_sae → name_concepts → merge_concepts → train_concept_classifier</text>
+</g>
+</svg>
+<figcaption>Górny rząd to poziom minimum (sam PyTorch), dolny to poziom ambitny. Pomarańczowy jest tylko krok, który wysyła zapytania do LLM. Scalanie też woła API, ale tylko po embeddingi nazw, czyli kilka requestów.</figcaption>
+</figure>
+<div class="figs">
+<div><b>72,2%</b><span>ResNet-18, test (val 73,8%)</span></div>
+<div><b>358 / 512</b><span>neuronów SAE po przycięciu, L1 = 0.004</span></div>
+<div><b>89,8%</b><span>accuracy odzyskane przez SAE po przycięciu</span></div>
+<div class="hot"><b>298 / 358</b><span>neuronów nazwanych, reszta po resecie limitu</span></div>
+</div>
+</div>
+</header>
+
+<nav aria-label="Sekcje"><div class="scroll">
+<a href="#uruchomienie">Uruchomienie</a><a href="#moduly">Moduły i metody</a><a href="#wyniki">Gdzie lądują wyniki</a><a href="#limity">Limity i cache</a><a href="#stan">Stan i pułapki</a>
+</div></nav>
+
+<section class="band" id="uruchomienie">
+<div class="wrap">
+<h2>Uruchomienie, krok po kroku</h2>
+<p>Każdy krok to osobny skrypt <code>python -m concept_learning.scripts.&lt;nazwa&gt;</code>. Każdy skrypt czyta hiperparametry z <code>configs/cub.json</code> i zapisuje nowy run do <code>outputs/&lt;etap&gt;/&lt;prefiks&gt;_&lt;data&gt;/</code>. Następny krok dostaje ścieżkę poprzedniego. Na laptopie bez GPU zamień <code>cu128</code> na <code>cpu</code>.</p>
+<div class="steps" id="steps"></div>
+</div>
+</section>
+
+<section class="band dark" id="moduly">
+<div class="wrap">
+<h2>Moduły i metody</h2>
+<p>Kod mieści się w ok. 1550 liniach w <code>src/concept_learning/</code>. Moduły biblioteczne są na górze, skrypty pod nimi. Skrypty mają zawsze <code>parse_args(argv=None)</code> i <code>main(argv=None)</code>, więc da się je wołać z testów i notebooków.</p>
+<div id="mods"></div>
+</div>
+</section>
+
+<section class="band" id="wyniki">
+<div class="wrap">
+<h2>Gdzie lądują wyniki</h2>
+<p>Każdy run zapisuje <code>run_info.json</code> ze ścieżką do runu, z którego korzystał, więc łańcuch da się odtworzyć wstecz od klasyfikatora aż do checkpointu. <code>topk.latest_run(kind)</code> wybiera najnowszy run danego etapu, gdy nie podasz ścieżki.</p>
+<pre class="tree">outputs/
+├─ classifier/resnet18_cub_&lt;data&gt;/        model.pt, metrics.json, training_curves.png
+├─ activations/activations_&lt;backbone&gt;_&lt;data&gt;/
+│    activations_{train,val,test}.pt     features [N×512], labels, image_names
+│    run_info.json                        backbone, checkpoint, classifier_accuracy
+├─ sae/sae_&lt;backbone&gt;_&lt;data&gt;/
+│    sae.pt, kept_indices.pt, neuron_active_counts.pt
+│    metrics.json (+ pruning), history.json, pruning_curve.csv, plots/
+├─ sae_sweep/sweep_&lt;backbone&gt;_&lt;data&gt;/l1_&lt;wartość&gt;/   pełny run SAE na każde L1
+├─ concepts/concepts_&lt;backbone&gt;_&lt;data&gt;/
+│    concept_names.csv                    neuron, concept_name, class_leak, n_active_images, top_classes
+│    concept_names_merged.csv             neuron, concept_name, concept_id, merged_name
+│    merge_report.txt, run_info.json (pełne prompty), examples/&lt;neuron&gt;.jpg
+├─ concept_classifier/conceptclf_&lt;backbone&gt;_&lt;data&gt;/
+│    metrics.json, class_concepts.csv, model.npz, features.npz, run_info.json
+└─ llm_cache/   &lt;sha256&gt;.json na każde zapytanie, usage.json (licznik dzienny)</pre>
+</div>
+</section>
+
+<section class="band dark" id="limity">
+<div class="wrap">
+<h2>Limity i cache: zapytanie wysłane raz to zapytanie zapłacone raz</h2>
+<p>Wszystkie wywołania Gemini przechodzą przez <code>llm.cached_call</code>. Kolejność jest zawsze ta sama:</p>
+<div class="state" id="flow"></div>
+<p class="note">Licznik w <code>usage.json</code> zeruje się o północy czasu pacyficznego, czyli o 9:00 w Polsce. Liczy każdą próbę, także ponowienia i embeddingi, więc jest ostrożniejszy niż prawdziwy limit Google.</p>
+</div>
+</section>
+
+<section class="band" id="stan">
+<div class="wrap">
+<h2>Stan na dziś i pułapki</h2>
+<div class="state" id="state"></div>
+<h3>Rzeczy, o które łatwo się potknąć</h3>
+<dl id="traps"></dl>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">
+<p>Prompty do nazywania i przygotowanie zdjęć są zaadaptowane z <a href="https://github.com/Antonio-Dee/M-CBM">M-CBM</a> (MIT), zob. <code>THIRD_PARTY_NOTICES.md</code>. Liczby na tej stronie pochodzą z runu z 18.12.2026 na CPU (MacBook) z checkpointem z Colaba.</p>
+</div></footer>
+
+<script>
+{
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const X='uv run --extra cu128';
+const steps=[
+['Instalacja','Zależności bazowe, PyTorch z CUDA i extra <code>llm</code> (google-genai, python-dotenv). Klucz z Google AI Studio wklej do <code>keys.env</code>, wzór jest w <code>keys.env.example</code>.','uv sync --extra cu128 --extra llm\ncp keys.env.example keys.env'],
+['1. Dane','Pobiera i rozpakowuje CUB (~1,1 GB) do <code>datasets/</code>. Inne miejsce ustawisz zmienną <code>DATASET_FOLDER</code>.',X+' python -m concept_learning.scripts.download_cub'],
+['2. Klasyfikator','Fine-tuning ResNet-18 z wagami ImageNet: SGD z momentum, cosine LR, 40 epok, głowa z 10× większym LR. Zapisuje checkpoint z najlepszą accuracy na val. Krok można pominąć i pobrać gotowy <code>model.pt</code> z Dysku (ID jest w notebooku Colab).',X+' python -m concept_learning.scripts.train_classifier --config configs/cub.json'],
+['3. Embeddingi','Przepuszcza train / val / test przez backbone bez augmentacji i zapisuje 512-wymiarowy avgpool, etykiety i nazwy plików. Przy okazji liczy accuracy klasyfikatora na każdym splicie.',X+' python -m concept_learning.scripts.extract_activations --config configs/cub.json --checkpoint outputs/classifier/<RUN>/model.pt'],
+['4. SAE','Trenuje SAE na embeddingach train, z early stoppingiem na val. Potem wycina neurony, które rzadko się włączają. Docelowe L1 to 0.004 (config ma 0.008): najprościej uruchomić sweep tylko z tą wartością.',X+' python -m concept_learning.scripts.sweep_sae --config configs/cub.json --activation-dir outputs/activations/<RUN> --l1 0.004'],
+['5. Nazwy (LLM)','Najpierw próba na 10 neuronach, żeby sprawdzić klucz i model. Potem <code>--resume</code> dokańcza resztę w tym samym runie. Przy dziennym limicie skrypt zapisuje stan i wypisuje polecenie do wznowienia.',X+' --extra llm python -m concept_learning.scripts.name_concepts --config configs/cub.json --sae-dir <SAE> --neurons 0-10\n'+X+' --extra llm python -m concept_learning.scripts.name_concepts --config configs/cub.json --resume outputs/concepts/<RUN>'],
+['6. Scalanie (LLM, embeddingi)','Embeduje nazwy i łączy te z podobieństwem cosinusowym ≥ 0,95. Próg dobierzesz ręcznie z <code>merge_report.txt</code> i nadpiszesz przez <code>--threshold</code>. Kolejne uruchomienia z tymi samymi nazwami idą z cache.',X+' --extra llm python -m concept_learning.scripts.merge_concepts --config configs/cub.json --concept-dir outputs/concepts/<RUN>'],
+['7. Klasyfikator na pojęciach','Regresja logistyczna L1 na zsumowanych aktywacjach pojęć dla każdego C z configu. Wybiera C po val. Bez LLM. Jedno C to kilka minut na CPU.',X+' python -m concept_learning.scripts.train_concept_classifier --config configs/cub.json --concept-dir outputs/concepts/<RUN>'],
+['8. Notebooki','<code>topk_neurons.ipynb</code>: galeria Top-K i czystość klas. <code>concepts.ipynb</code>: tabela pojęć, galeria z nazwami, accuracy względem C i wyjaśnienia predykcji. Oba commitujemy z wynikami.',X+' jupyter lab notebooks/']
+];
+document.getElementById('steps').innerHTML=steps.map(([t,d,c],i)=>`<div class="step"><div><h3>${t}</h3><p>${d}</p></div><div class="cmd"><button type="button" data-i="${i}">Kopiuj</button><pre><code>${esc(c)}</code></pre></div></div>`).join('');
+document.getElementById('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;navigator.clipboard.writeText(steps[b.dataset.i][2]).then(()=>{b.textContent='Skopiowano';setTimeout(()=>b.textContent='Kopiuj',1500)},()=>{b.textContent='Zaznacz ręcznie'})});
+
+const mods=[
+['utils.py','Wspólne drobiazgi.',[
+['load_config / load_json / save_json','Czytanie i zapis JSON-ów: configu, metryk, run_info.'],
+['set_seed(seed)','Ustawia seed dla random, numpy i torch (z CUDA), żeby runy dało się powtórzyć.'],
+['resolve_device(override)','cuda, jeśli jest, inaczej cpu. MPS na Macu nie jest używane.'],
+['new_run_dir(output_dir, parent, prefix)','Tworzy outputs/<parent>/<prefix>_<YYYYmmdd_HHMMSS>. Wywala się, jeśli katalog już istnieje, więc run nigdy nie nadpisze innego.']]],
+['data.py','CUB-200-2011 i transformacje obrazów.',[
+['CUBDataset(root, transform, train)','Łączy images.txt, etykiety i oficjalny podział train/test. Nazwy klas bez numeru i podkreśleń („Black footed Albatross”). load_image_by_name otwiera plik jako RGB.'],
+['eval_transform / train_transform','Ewaluacja: resize 256, crop 224, normalizacja ImageNet. Trening: RandomResizedCrop i flip.'],
+['display_transform','To samo co eval, ale bez tensora i normalizacji. Daje zdjęcie 224×224 do pokazania lub wysłania do LLM.'],
+['get_splits(val_split, seed)','Oficjalny test plus walidacja wycięta z train, stratyfikowana po klasach: 10% to 600 zdjęć, po 3 na klasę.']]],
+['models.py','Backbone rozbity na mapę cech i liniową głowę.',[
+['Backbone','feature_map daje [B,512,7,7], embed robi średnią po H i W, a head to warstwa fc. Rozbicie pozwala liczyć mapy pojęć na 7×7, zanim informacja przestrzenna zniknie.'],
+['resnet18_backbone / wrap_torchvision_resnet','ResNet-18 z torchvision z nową głową na 200 klas, opakowany w Backbone.'],
+['pytorchcv_backbone','Gotowy resnet18_cub autorów M-CBM, do porównań.'],
+['load_backbone(name, checkpoint)','Ładuje jeden z dwóch backbone’ów w trybie eval.']]],
+['sae.py','Sparse Autoencoder taki sam jak w bibliotece sparse_autoencoder 1.10 używanej przez M-CBM.',[
+['SparseAutoencoder.encode(x)','ReLU(W_enc (x − b) + b_enc). Wynik to wektor aktywacji neuronów SAE, w większości zer.'],
+['decode(a)','a · W_decᵀ + b. Wspólny bias b jest odejmowany przed enkoderem i dodawany po dekoderze.'],
+['normalize_decoder','Po każdym kroku optymalizatora kolumny dekodera wracają na sferę jednostkową. Bez tego L1 dałoby się oszukać, zmniejszając aktywacje i powiększając kolumny.'],
+['_remove_parallel_gradient','Hook na gradiencie dekodera: usuwa składową równoległą do kolumny, żeby krok nie wypychał jej poza sferę.'],
+['decoder_direction(neuron)','Kolumna dekodera, czyli kierunek w przestrzeni 512, który ten neuron „dopisuje”. Używana do map pojęć.'],
+['sae_loss','MSE rekonstrukcji plus L1 · Σ|a|. Zwraca też średnie L0, czyli ile neuronów włącza się na obraz.']]],
+['scripts/train_sae.py','Trening, przycinanie i wykresy jednego SAE.',[
+['run_epoch','Jedna epoka w losowej kolejności, z normalize_decoder po każdym kroku. Bez optymalizatora liczy tylko metryki.'],
+['train(config, activation_dir, run_dir)','Adam, early stopping po val total loss (cierpliwość 50 epok), zapis najlepszego stanu, potem przycinanie i wykresy.'],
+['neuron_active_counts','Na ilu zdjęciach train każdy neuron ma aktywację > 0.'],
+['recovered_metrics','Podmienia embedding na rekonstrukcję SAE (tylko z zachowanymi neuronami) i sprawdza głowę ResNetu. Wynik (zero − rekon) / (zero − oryginał): 1 to jak oryginał, 0 to jak wyzerowany embedding.'],
+['run_pruning','Idzie po progach liczby aktywnych zdjęć od dołu i wybiera najwyższy, przy którym recovered CE spada najwyżej o 0,005. Minimum to 25 zdjęć. U nas próg wyszedł 165.']]],
+['scripts/sweep_sae.py','Ten sam train() dla kilku L1 obok siebie.',[
+['main','Dla każdego L1 pełny run SAE w l1_<wartość>/ plus summary.csv i sweep.png z L0, MSE i recovered loss/acc. Czerwona linia to L0 z artykułu (7,66).']]],
+['purity.py','Czy neuron to pojęcie, czy detektor klasy.',[
+['neuron_purity','Najczęstsza klasa wśród top-k zdjęć neuronu i jej udział.'],
+['class_purity(sae_dir)','Udział detektorów klas (≥ 80% top-10 z jednej klasy), neuronów rozmytych (≥ 8 klas) i wariancji wewnątrzklasowej embeddingów.']]],
+['topk.py','NeuronExplorer: wszystko, co dotyczy pojedynczego neuronu SAE.',[
+['latest_run(kind, backbone)','Najnowszy katalog w outputs/<kind>/ według czasu modyfikacji.'],
+['NeuronExplorer(sae_dir)','Ładuje SAE, backbone i aktywacje SAE na train (activations [N×512]), labels, image_names, kept_indices i liczby aktywnych zdjęć.'],
+['top_images(neuron, k)','Indeksy i wartości k najmocniejszych aktywacji, tylko dodatnie.'],
+['concept_maps(images, neuron)','ReLU(Σ_c fmap[c,h,w] · d[c]): rzut mapy 7×7×512 na kierunek dekodera. Pokazuje, gdzie na zdjęciu jest pojęcie.'],
+['heatmap_overlays / plot_neuron','Galeria: zdjęcia z kolorową mapą, a pod nimi histogram klas w top-50.'],
+['inactive_images(neuron, n)','Zdjęcia, na których neuron ma 0. Połowa to najbardziej podobne (cosinus embeddingów) do średniej top-aktywnych, czyli trudne kontrprzykłady. Druga połowa jest losowa, z seedem równym numerowi neuronu.',1],
+['masked_images(images, neuron)','Mapa pojęcia przeskalowana do 224×224 i podzielona przez maksimum. Piksele ≥ 0,5 zostają, reszta jest przyciemniona do 20%.',1],
+['class_counts / neurons_by_frequency','Licznik klas w top-N i neurony posortowane od najczęściej aktywnych.']]],
+['llm.py','Cienka warstwa na google-genai: klucz, cache, limity.',[
+['client()','Klucz z GEMINI_API_KEY albo z keys.env. Klient jest tworzony raz.',1],
+['wait_for_slot(config)','Sprawdza dzienny licznik w usage.json (data według czasu pacyficznego). Po llm_rpd zgłasza DailyQuotaReached. Czeka 60/llm_rpm s od poprzedniego zapytania i zwiększa licznik.',1],
+['cached_call(config, key_parts, request)','Klucz to sha256 z modelu, tekstów i bajtów obrazów. Trafienie w cache zwraca wynik bez sieci. Przy 429 i 5xx ponawia do 5 razy z opóźnieniem 5, 10, 20, 40 s. 429 z „PerDay” w treści od razu daje DailyQuotaReached.',1],
+['generate_json(parts, schema, system, config)','Teksty i obrazy PIL (jako JPEG) w jednej wiadomości. temperature=0, odpowiedź wymuszona schematem JSON.',1],
+['embed(texts, config)','gemini-embedding-001, task_type SEMANTIC_SIMILARITY, paczki po 100. Zwraca np.ndarray [N×3072].',1]]],
+['naming.py','Jedno zapytanie na neuron.',[
+['PROMPT_BEFORE_IMAGES / PROMPT_AFTER_IMAGES','Prompty skopiowane z M-CBM. System prompt: „You are an expert in ornithology.”. W {classes} trafia 5 najczęstszych klas wśród top-50 zdjęć.',1],
+['neuron_images','10 top zdjęć z maską i 10 nieaktywnych bez maski, z aktywacjami.',1],
+['name_neuron(explorer, neuron, config)','Wysyła prompt z obrazami i podpisami „Image i, activation x.xx”. Jeśli nazwa zawiera grupę ptaków z CUB (ostatnie słowo nazwy klasy: swallow, gull, warbler…), ponawia raz z prośbą o atrybut wizualny. Jeśli dalej zawiera, ustawia class_leak.',1],
+['image_grid','Siatka 5×4 tego, co poszło do modelu. Trafia do examples/<neuron>.jpg.',1]]],
+['scripts/name_concepts.py','Pętla po kept_indices, odporna na przerwanie.',[
+['main','Nowy run albo --resume. Pomija neurony, które już są w concept_names.csv, i dopisuje wiersz po każdym neuronie (flush). Przy DailyQuotaReached kończy się czysto i wypisuje polecenie do wznowienia. --neurons 0-10 to pozycje w kept_indices, nie numery neuronów.',1]]],
+['scripts/merge_concepts.py','Od nazw do pojęć.',[
+['main','Embeddingi szablonu „a visual attribute of a bird: {name}”, macierz cosinusów, graf krawędzi ≥ progu i jego składowe spójne (scipy connected_components, równoważne union-find). Grupa dostaje nazwę neuronu, który włącza się na największej liczbie zdjęć. Raport podaje 20 par tuż pod progiem.',1]]],
+['scripts/train_concept_classifier.py','Interpretowalny klasyfikator.',[
+['concept_features','Aktywacje SAE na train/val/test, wycięte do nazwanych neuronów i zsumowane w obrębie concept_id przez macierz one-hot.',1],
+['main','Standaryzacja statystykami train, LogisticRegression(l1_ratio=1, solver="saga") dla każdego C, wybór C po val. Zapisuje wagi, cechy, top-5 pojęć na klasę i accuracy ResNetu jako punkt odniesienia.',1],
+['explain(run_dir, idx, split)','Przewidziana klasa, prawdziwa klasa i 5 pojęć o największym wkładzie waga × cecha dla tej klasy.',1]]]
+];
+document.getElementById('mods').innerHTML=mods.map(([f,d,fns])=>`<div class="mod"><h3>${f}</h3><p>${d}</p><dl>${fns.map(([n,t,nw])=>`<dt>${esc(n)}${nw?'<span class="tag">nowe</span>':''}</dt><dd>${esc(t)}</dd>`).join('')}</dl></div>`).join('');
+
+const flow=[['1. cache','Hash z modelu, promptu i obrazów. Jest plik? Zwróć go i nie licz zapytania.',100],['2. limit dzienny','Licznik ≥ llm_rpd (450)? DailyQuotaReached, skrypt zapisuje stan.',80],['3. tempo','Odczekaj 60 / llm_rpm (8) = 7,5 s od poprzedniego zapytania.',60],['4. zapytanie','429 lub 5xx: ponów (5, 10, 20, 40 s). 429 dzienny: stop.',40],['5. zapis','Odpowiedź ląduje w cache. Następne uruchomienie jej nie wyśle.',20]];
+document.getElementById('flow').innerHTML=flow.map(([a,b])=>`<div class="bar" style="grid-template-columns:minmax(0,11rem) minmax(0,1fr)"><strong>${a}</strong><span>${b}</span></div>`).join('');
+
+const state=[['ResNet-18, test accuracy',72.2,'72,2%'],['Recovered accuracy po przycięciu',89.8,'89,8%'],['Neurony nazwane',298/358*100,'298 / 358',1],['Neurony z przeciekiem klasy',22/298*100,'22 / 298'],['Zapytania 18.12 (limit 450)',100,'450',1]];
+document.getElementById('state').innerHTML=state.map(([a,v,t,h])=>`<div class="bar${h?' hot':''}"><span>${a}</span><i><s style="width:${v}%"></s></i><em>${t}</em></div>`).join('');
+
+const traps=[
+['Nic nie jest jeszcze zacommitowane','Kod jest na branchu llm-support. Scalanie, klasyfikator i notebook concepts.ipynb czekają na 60 brakujących nazw.'],
+['L1 w configu ≠ L1 docelowe','configs/cub.json ma 0.008, a runy LLM zakładają SAE z L1 = 0.004. Podawaj ten run przez --sae-dir.'],
+['Firmowy proxy SSL','uv potrzebuje UV_SYSTEM_CERTS=1, a download_cub i gdown biorą certyfikaty z certifi i odbijają się od proxy. Lokalnie CUB jest w ../M-CBM/datasets (DATASET_FOLDER).'],
+['Ogólnikowe nazwy','flash-lite czasem odpowiada „bird”, „passerine bird” albo „bird head”. Przy progu 0,95 skleją się w kilka dużych pojęć. To ograniczenie modelu, nie kodu. Pomoże ręczna korekta progu albo mocniejszy model przez --model.'],
+['Cache po treści, nie po neuronie','Zmiana promptu, maski albo modelu daje nowy hash, więc wszystkie zapytania pójdą od nowa i zjedzą limit.'],
+['Detektory klas','Duża część neuronów SAE na penultimate layer to detektory pojedynczych gatunków (zob. topk_neurons.ipynb). Nazwa od LLM nie zmienia tego, czego neuron faktycznie się nauczył.']
+];
+document.getElementById('traps').innerHTML=traps.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
+}
+</script>
+</body>
+</html>

@@ -21,6 +21,7 @@ dependencies = [
 [project.optional-dependencies]
 cpu = ["torch>=2.7", "torchvision>=0.22"]
 cu128 = ["torch>=2.7", "torchvision>=0.22"]
+llm = ["google-genai", "python-dotenv"]
 
 [dependency-groups]
 dev = ["pytest>=8.3", "nbconvert>=7.16"]
