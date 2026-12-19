@@ -28,6 +28,6 @@
     "naming_n_active": 10,
     "naming_n_inactive": 10,
     "naming_top_classes": 5,
-    "merge_similarity_threshold": 0.95,
+    "merge_similarity_threshold": 0.985,
     "concept_clf_C": [0.01, 0.03, 0.1, 0.3, 1.0]
 }

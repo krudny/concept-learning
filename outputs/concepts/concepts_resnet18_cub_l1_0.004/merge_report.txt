@@ -1,0 +1,71 @@
+Threshold: 0.985
+Concepts before merging: 358
+Concepts after merging: 260
+
+Merged groups:
+  bird: bird (2) | bird (98) | bird (142) | bird (250) | bird (312) | bird (342) | bird (494)
+  bird head: bird head (3) | head of bird (39) | bird head (129) | bird head (161) | bird head (379) | bird head (388) | bird head (464)
+  yellow underparts: yellow underparts (4) | yellowish underparts (97) | yellow underparts (116) | yellowish underparts (361) | yellowish underparts (362)
+  bright orange breast feathers: bright orange breast (11) | bright orange breast feathers (236)
+  hooked bill: hooked bill (14) | hooked bill (35) | hooked bill (144)
+  perched bird: perched bird (15) | perched bird (58) | perched bird (254) | perched bird (294) | perched bird (454)
+  passerine bird: passerine bird (23) | passerine bird (87) | passerine bird (177) | passerine bird (185) | passerine bird (303) | passerine bird (340) | passerine bird (364) | passerine bird (447) | passerine bird (486)
+  streaked breast: streaked breast (27) | streaked breast (56) | streaked breast plumage (168) | streaked breast (184) | streaked breast (247) | streaked breast pattern (298) | streaked breast (499)
+  black cap: black cap on head (31) | black cap (465)
+  bird breast: bird breast (38) | bird breast (183) | avian breast (206) | bird breast (399) | bird breast (415)
+  caprimulgiform bird: caprimulgiform bird (53) | caprimulgiform bird (221)
+  black plumage: black plumage (67) | black plumage (373)
+  red throat: red throat (69) | red throat patch (385)
+  yellow breast: yellowish breast (76) | yellow breast (174) | yellow breast (259) | yellow breast (281) | yellow breast (359) | yellow breast plumage (393) | yellow breast (492)
+  flying bird: flying bird (82) | flying bird (483)
+  blue bird: blue bird (88) | blue bird (475)
+  water bird: water bird (91) | water bird (341) | water bird (498)
+  yellow breast and throat: yellow breast and throat (94) | yellow breast and throat (137)
+  seabird: seabird (95) | seabird (258) | seabird (411) | seabird (455)
+  red bill: red bill (96) | red bill (265) | red bill (368) | red bill (425)
+  red head: red head (122) | red head (332) | red head (450)
+  seabird in flight: seabird in flight (127) | seabird in flight (451)
+  yellow plumage: yellow plumage (145) | yellow plumage (297) | yellow plumage (422)
+  bird belly: bird belly (151) | bird belly (246)
+  black and white plumage: black and white plumage (158) | black and white plumage (179) | black and white plumage (195) | black and white bird (296)
+  red breast: red breast (164) | red breast (223) | red breast (275) | red breasted bird (337)
+  bird body: bird body (165) | bird body (237) | bird body (432) | bird body (459) | bird body (489)
+  chestnut flank patches: chestnut flank patches (182) | chestnut flank patches (270)
+  white eyebrow stripe: white eyebrow stripe (189) | white eyebrow stripe (218) | white eyebrow stripe (462) | white eyebrow stripe (474)
+  passerine bird chest: passerine bird chest (205) | passerine bird chest (480)
+  bird body with wings and tail: bird body with wings and tail (211) | bird body with wings and tail (410)
+  black head: black head (215) | black bird head (426)
+  brown and white streaked passerine: brown and white streaked passerine (243) | brown and white streaked passerine (403)
+  white belly: white belly (248) | white breast and belly (441)
+  bird chest: bird chest (284) | bird chest (434)
+  orange wing patch: orange wing patch (290) | orange wing patch (404)
+  yellow bird: yellow bird (301) | yellow bird (371) | yellow bird (439)
+  red eye: red eye (327) | red eye (412)
+  bird beak: bird beak (345) | bird beak (372)
+  corvid: corvid (349) | corvid (501)
+  brown bird: brown bird (355) | brown bird (431)
+  glossy black plumage: glossy black plumage (363) | glossy black plumage (389)
+  blue feathers: blue feathers (384) | blue plumage (400)
+  black and white spotted plumage: black and white spotted plumage (398) | black and white spotted feathers (438)
+
+Closest pairs below the threshold:
+  0.985  yellow bill  |  yellowish bill
+  0.984  yellow plumage  |  yellow body
+  0.984  yellow body  |  yellow plumage
+  0.984  yellow plumage  |  yellow body
+  0.984  blue and white plumage  |  blue and white bird
+  0.984  yellow breasted bird  |  yellow breast
+  0.984  yellow breasted bird  |  yellow breast
+  0.984  yellow breasted bird  |  yellow breast
+  0.984  yellow breasted bird  |  yellow breast
+  0.984  yellow breasted bird  |  yellow breast
+  0.983  brown and white breast feathers  |  mottled brown and white breast feathers
+  0.983  waterbird head and neck  |  waterbird body and neck
+  0.983  yellow bird  |  yellow body
+  0.983  yellow bird  |  yellow body
+  0.983  yellow body  |  yellow bird
+  0.982  black and white spotted or barred plumage on a bird  |  black and white spotted plumage
+  0.982  passerine bird chest and head  |  passerine bird head and breast
+  0.981  black and white head pattern  |  black and white striped head pattern
+  0.981  yellowish breast  |  yellow breast plumage
+  0.980  yellow bird with black head and wings  |  yellow body with black wings
