@@ -1,6 +1,6 @@
 {
   "backbone": "resnet18_cub",
-  "checkpoint": "/Users/kamil.rudny/Desktop/Personal/git/concept-learning/outputs/model/model.pt",
+  "checkpoint": "outputs/model/model.pt",
   "val_split": 0.1,
   "seed": 42,
   "classifier_accuracy": {

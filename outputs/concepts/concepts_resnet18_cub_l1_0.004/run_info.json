@@ -1,5 +1,5 @@
 {
-  "sae_dir": "/Users/kamil.rudny/Desktop/Personal/git/concept-learning/outputs/sae/sae_resnet18_cub_l1_0.004",
+  "sae_dir": "outputs/sae/sae_resnet18_cub_l1_0.004",
   "model": "gemini-3.5-flash-lite",
   "config": {
     "val_split": 0.1,

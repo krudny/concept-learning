@@ -1,5 +1,5 @@
 {
-  "activation_dir": "/Users/kamil.rudny/Desktop/Personal/git/concept-learning/outputs/activations/activations_resnet18_cub_main",
+  "activation_dir": "outputs/activations/activations_resnet18_cub_main",
   "config": {
     "val_split": 0.1,
     "seed": 42,
