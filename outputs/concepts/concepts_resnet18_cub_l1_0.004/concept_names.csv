@@ -297,3 +297,63 @@ neuron,concept_name,class_leak,n_active_images,top_classes
 425,red bill,False,525,Crested Auklet; Horned Puffin; Parakeet Auklet; Red legged Kittiwake; Red headed Woodpecker
 426,black bird head,False,297,Pigeon Guillemot; Rusty Blackbird; Brewer Blackbird; Pine Grosbeak; Gray crowned Rosy Finch
 429,bird standing on a wooden post,False,238,Nighthawk; Western Meadowlark; Pileated Woodpecker; Ivory Gull; Herring Gull
+430,bird mask,False,208,Forsters Tern; Pigeon Guillemot; Green Jay; Bohemian Waxwing; Common Yellowthroat
+431,brown bird,False,460,House Wren; Black billed Cuckoo; Cedar Waxwing; Brown Thrasher; Yellow billed Cuckoo
+432,bird body,False,232,Clark Nutcracker; European Goldfinch; Golden winged Warbler; Loggerhead Shrike; Blue Jay
+434,bird chest,False,266,Horned Puffin; Red headed Woodpecker; Hooded Merganser; Black throated Blue Warbler; Pigeon Guillemot
+435,yellow underparts and black wings with white patches,False,321,Evening Grosbeak; European Goldfinch; American Goldfinch; Hooded Merganser; Tropical Kingbird
+436,passerine bird perched on a branch,False,460,Bobolink; Western Meadowlark; Orchard Oriole; Seaside Sparrow; Sayornis
+438,black and white spotted feathers,False,281,Red cockaded Woodpecker; Downy Woodpecker; American Three toed Woodpecker; Spotted Catbird; Red bellied Woodpecker
+439,yellow bird,False,251,Blue winged Warbler; Palm Warbler; Tennessee Warbler; Orange crowned Warbler; Tree Sparrow
+441,white breast and belly,False,324,Artic Tern; Forsters Tern; Herring Gull; Ring billed Gull; Bohemian Waxwing
+443,passerine wing bars,False,255,Least Flycatcher; Sayornis; Bank Swallow; Pigeon Guillemot; Slaty backed Gull
+444,marsh wren,True,312,Marsh Wren; House Wren; Bewick Wren; Rufous Hummingbird; Carolina Wren
+445,white head with yellow beak,False,204,California Gull; Herring Gull; Red legged Kittiwake; Ring billed Gull; Glaucous winged Gull
+447,passerine bird,False,292,American Pipit; Summer Tanager; Winter Wren; Rusty Blackbird; Herring Gull
+450,red head,False,417,Red headed Woodpecker; Black throated Blue Warbler; Prothonotary Warbler; Scarlet Tanager; Horned Puffin
+451,seabird in flight,False,271,Laysan Albatross; Frigatebird; Long tailed Jaeger; Sooty Albatross; Bank Swallow
+453,iridescent throat patch,False,289,Anna Hummingbird; Mallard; Kentucky Warbler; Ruby throated Hummingbird; Spotted Catbird
+454,perched bird,False,257,Olive sided Flycatcher; Pied Kingfisher; Frigatebird; Elegant Tern; Gray Kingbird
+455,seabird,False,195,Black footed Albatross; Rhinoceros Auklet; Pelagic Cormorant; Pacific Loon; Horned Grebe
+456,grey and white underparts,False,328,Florida Jay; Sayornis; Olive sided Flycatcher; Yellow bellied Flycatcher; Seaside Sparrow
+457,striped bird head,False,363,Brewer Sparrow; Clay colored Sparrow; Baird Sparrow; Chipping Sparrow; Bewick Wren
+458,yellow head,False,263,Yellow headed Blackbird; Blue winged Warbler; Hooded Oriole; Prothonotary Warbler; Golden winged Warbler
+459,bird body,False,310,House Wren; Bewick Wren; Gadwall; Parakeet Auklet; Rhinoceros Auklet
+462,white eyebrow stripe,False,362,Carolina Wren; Winter Wren; Cactus Wren; Tree Sparrow; Palm Warbler
+464,bird head,False,476,Heermann Gull; Bronzed Cowbird; Least Auklet; Horned Grebe; Eared Grebe
+465,black cap,False,343,Wilson Warbler; Prothonotary Warbler; Yellow Warbler; Hooded Warbler; Mallard
+468,small brownish bird with barred wings,False,282,Marsh Wren; Carolina Wren; Winter Wren; House Wren; Black Tern
+469,vibrant multi-colored plumage,False,324,Painted Bunting; Vermilion Flycatcher; Orchard Oriole; Summer Tanager; Green tailed Towhee
+470,yellow breast with dark streaks,False,221,Cape May Warbler; Palm Warbler; Canada Warbler; Yellow throated Vireo; Le Conte Sparrow
+471,white breast and black crown,False,350,White breasted Nuthatch; Black and white Warbler; Worm eating Warbler; Blue Jay; Warbling Vireo
+472,gray bird body,False,436,Gray Catbird; American Crow; Dark eyed Junco; Bewick Wren; Ring billed Gull
+473,perched songbird,False,241,Red eyed Vireo; Grasshopper Sparrow; Chestnut sided Warbler; Blue headed Vireo; Warbling Vireo
+474,white eyebrow stripe,False,230,Louisiana Waterthrush; Northern Waterthrush; Palm Warbler; Brown Thrasher; American Pipit
+475,blue bird,False,195,Tree Swallow; Indigo Bunting; Cerulean Warbler; Cape Glossy Starling; Black throated Blue Warbler
+477,tern,True,205,Least Tern; Black Tern; Elegant Tern; Forsters Tern; Common Tern
+478,avian back or wing feathers,False,188,Hooded Merganser; Boat tailed Grackle; Eastern Towhee; Barn Swallow; Ring billed Gull
+480,passerine bird chest,False,253,Swainson Warbler; Great Crested Flycatcher; Spotted Catbird; House Wren; Rufous Hummingbird
+482,seagull,False,349,Ring billed Gull; California Gull; Herring Gull; Marsh Wren; Brown Pelican
+483,flying bird,False,276,Sayornis; Long tailed Jaeger; Black Tern; Cliff Swallow; Bank Swallow
+484,grayish-brown bird chest and belly,False,239,Western Wood Pewee; Olive sided Flycatcher; Parakeet Auklet; Least Flycatcher; Purple Finch
+485,yellow breast with black streaking,False,328,Magnolia Warbler; Cape May Warbler; Myrtle Warbler; Chestnut sided Warbler; Harris Sparrow
+486,passerine bird,False,307,Warbling Vireo; Red eyed Vireo; House Wren; White breasted Kingfisher; Rufous Hummingbird
+487,streaked brown chest feathers,False,283,House Sparrow; White throated Sparrow; Field Sparrow; Bewick Wren; Gadwall
+488,bright orange plumage with black mask,False,260,Baltimore Oriole; Hooded Oriole; Long tailed Jaeger; Elegant Tern; Scarlet Tanager
+489,bird body,False,410,Louisiana Waterthrush; Slaty backed Gull; Worm eating Warbler; Black billed Cuckoo; Northern Fulmar
+492,yellow breast,False,292,Prothonotary Warbler; White breasted Kingfisher; Hooded Oriole; Green Kingfisher; Pacific Loon
+494,bird,False,476,Spotted Catbird; Yellow bellied Flycatcher; Parakeet Auklet; Least Auklet; Golden winged Warbler
+495,brown patterned bird chest,False,259,Bewick Wren; Swainson Warbler; House Wren; Carolina Wren; Cardinal
+496,rock wren,True,338,Rock Wren; House Wren; Sage Thrasher; American Pipit; Horned Lark
+497,spotted bird chest,False,329,Cactus Wren; Geococcyx; Sage Thrasher; Rock Wren; Western Meadowlark
+498,water bird,False,326,Hooded Merganser; Western Grebe; Gadwall; White Pelican; Pacific Loon
+499,streaked breast,False,283,Savannah Sparrow; Song Sparrow; Vesper Sparrow; Louisiana Waterthrush; Le Conte Sparrow
+500,groove-billed black beak,False,260,Groove billed Ani; Scott Oriole; Shiny Cowbird; American Redstart; Whip poor Will
+501,corvid,False,214,American Crow; Common Raven; Shiny Cowbird; Fish Crow; Blue Grosbeak
+502,yellow underparts and dark eyeline,False,257,Mangrove Cuckoo; White eyed Vireo; Yellow throated Vireo; Warbling Vireo; Prairie Warbler
+503,red gular pouch,False,219,Frigatebird; Baltimore Oriole; Painted Bunting; Pigeon Guillemot; Parakeet Auklet
+504,white breast and rufous head,False,302,White breasted Kingfisher; Mallard; Anna Hummingbird; Parakeet Auklet; Rufous Hummingbird
+505,yellow rump,False,278,Myrtle Warbler; Golden winged Warbler; Chestnut sided Warbler; Palm Warbler; American Redstart
+507,spotted underparts,False,318,Spotted Catbird; Northern Waterthrush; Green Jay; Geococcyx; Ruby throated Hummingbird
+508,ground bird with long tail,False,539,Common Raven; Green tailed Towhee; Geococcyx; Blue Grosbeak; Gray Catbird
+510,water bird head,False,238,Pacific Loon; Brandt Cormorant; Eared Grebe; Pigeon Guillemot; Pied billed Grebe
